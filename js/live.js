@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-11-22 01:20 (HKT) 產生。 */
-var LIVE = { updated: "2026-11-22 01:20", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-11-22 07:02 (HKT) 產生。 */
+var LIVE = { updated: "2026-11-22 07:02", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -101,15 +101,15 @@ var RESULTS = [
   { gw: 10, kickoff: "2026-11-08T14:00:00Z", home: "IPS", away: "BOU", hs: 1, as: 2, venue: "Portman Road", att: 29396, goals: [ { p: "Evanilson", t: "BOU", min: "5" }, { p: "Leif Davis", t: "IPS", min: "46", og: true }, { p: "Jack Clarke", t: "IPS", min: "73", pen: true } ] },
   { gw: 10, kickoff: "2026-11-08T14:00:00Z", home: "SUN", away: "CHE", hs: 1, as: 0, venue: "Stadium of Light", att: 46388, goals: [ { p: "Enzo Le Fée", t: "SUN", min: "36", pen: true } ] },
   { gw: 10, kickoff: "2026-11-08T16:30:00Z", home: "MUN", away: "AVL", hs: 4, as: 4, venue: "Old Trafford", att: 74149, goals: [ { p: "Alysson", t: "AVL", min: "1" }, { p: "Nicolas Jackson", t: "AVL", min: "4" }, { p: "Bruno Fernandes", t: "MUN", min: "16", pen: true }, { p: "Youri Tielemans", t: "MUN", min: "44" }, { p: "John McGinn", t: "AVL", min: "48", pen: true }, { p: "Leon Goretzka", t: "AVL", min: "53" }, { p: "Joshua Zirkzee", t: "MUN", min: "90+2" }, { p: "Patrick Dorgu", t: "MUN", min: "90+6" } ] },
-  { gw: 11, kickoff: "2026-11-21T12:30:00Z", home: "MCI", away: "FUL", hs: 1, as: 1, venue: "Etihad Stadium", att: null, goals: [ { p: "Rodrigo Muniz", t: "FUL", min: "16" }, { p: "Elliot Anderson", t: "MCI", min: "57" } ] },
+  { gw: 11, kickoff: "2026-11-21T12:30:00Z", home: "MCI", away: "FUL", hs: 1, as: 1, venue: "Etihad Stadium", att: 60038, goals: [ { p: "Rodrigo Muniz", t: "FUL", min: "16" }, { p: "Elliot Anderson", t: "MCI", min: "57" } ] },
   { gw: 11, kickoff: "2026-11-21T15:00:00Z", home: "AVL", away: "SUN", hs: 0, as: 0, venue: "Villa Park", att: 36701, goals: [  ] },
   { gw: 11, kickoff: "2026-11-21T15:00:00Z", home: "BOU", away: "NFO", hs: 2, as: 0, venue: "Vitality Stadium", att: 12067, goals: [ { p: "Evanilson", t: "BOU", min: "19" }, { p: "Justin Kluivert", t: "BOU", min: "45+3" } ] },
   { gw: 11, kickoff: "2026-11-21T15:00:00Z", home: "CHE", away: "LEE", hs: 1, as: 4, venue: "Stamford Bridge", att: 39573, goals: [ { p: "Emmanuel Emegha", t: "CHE", min: "25" }, { p: "Noah Okafor", t: "LEE", min: "28" }, { p: "Dominic Calvert-Lewin", t: "LEE", min: "53", pen: true }, { p: "Noah Okafor", t: "LEE", min: "58" }, { p: "Brenden Aaronson", t: "LEE", min: "90+1" } ] },
   { gw: 11, kickoff: "2026-11-21T15:00:00Z", home: "COV", away: "CRY", hs: 3, as: 2, venue: "Coventry Building Society Arena", att: 31209, goals: [ { p: "Taiwo Awoniyi", t: "COV", min: "5" }, { p: "Yéremy Pino", t: "CRY", min: "13" }, { p: "Tatsuhiro Sakamoto", t: "COV", min: "30" }, { p: "Jørgen Strand Larsen", t: "CRY", min: "45+1" }, { p: "Dwight McNeil", t: "CRY", min: "85", og: true } ] },
-  { gw: 11, kickoff: "2026-11-21T15:00:00Z", home: "TOT", away: "IPS", hs: 2, as: 0, venue: "Tottenham Hotspur Stadium", att: null, goals: [ { p: "Luca Williams-Barnett", t: "TOT", min: "15" }, { p: "Dominic Solanke", t: "TOT", min: "51" } ] },
+  { gw: 11, kickoff: "2026-11-21T15:00:00Z", home: "TOT", away: "IPS", hs: 2, as: 0, venue: "Tottenham Hotspur Stadium", att: 61533, goals: [ { p: "Luca Williams-Barnett", t: "TOT", min: "15" }, { p: "Dominic Solanke", t: "TOT", min: "51" } ] },
+  { gw: 11, kickoff: "2026-11-21T17:30:00Z", home: "NEW", away: "ARS", hs: 2, as: 2, venue: "St. James' Park", att: 52661, goals: [ { p: "Eberechi Eze", t: "ARS", min: "33" }, { p: "Harvey Barnes", t: "NEW", min: "49" }, { p: "Malick Thiaw", t: "NEW", min: "62" }, { p: "Noni Madueke", t: "ARS", min: "78" } ] },
 ];
 var FIXTURES = [
-  { gw: 11, kickoff: "2026-11-21T17:30:00Z", home: "NEW", away: "ARS", venue: "St. James' Park" },
   { gw: 11, kickoff: "2026-11-22T14:00:00Z", home: "HUL", away: "BHA", venue: "The MKM Stadium" },
   { gw: 11, kickoff: "2026-11-22T16:30:00Z", home: "LIV", away: "MUN", venue: "Anfield", featured: true },
   { gw: 11, kickoff: "2026-11-23T20:00:00Z", home: "BRE", away: "EVE", venue: "Gtech Community Stadium" },
@@ -385,8 +385,8 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
+  { id: "UCIXm6RlfsU", title: "紐卡素 vs 阿仙奴-傑出阿仙奴Youtube Live--聲音直播球迷交流 22/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-21T20:07:11Z" },
   { id: "G58jZ9FHQoo", title: "雷獅要更加好 / 主力消耗比例全歐最高？/ 告別犯罪名將￼-傑出阿仙奴21/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-21T14:23:31Z" },
-  { id: "UCIXm6RlfsU", title: "紐卡素 vs 阿仙奴-傑出阿仙奴Youtube Live--聲音直播球迷交流 22/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-21T13:53:32Z" },
   { id: "01sFZm0OO6I", title: "續約，也可以不續約，有那位要忍痛割愛？ / 高安基老闆以阿仙奴作抵押借貸-傑出阿仙奴20/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-20T15:55:56Z" },
   { id: "zyVFOgetRaI", title: "阿仙奴數據統計有隱憂？-傑出阿仙奴18/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-18T17:56:52Z" },
   { id: "Bg6BEuXOcNo", title: "罪與罰-英超董事被114反咬，需要受到保護-文傑講波經18/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-18T16:12:15Z" },
