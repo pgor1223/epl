@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-11-21 03:58 (HKT) 產生。 */
-var LIVE = { updated: "2026-11-21 03:58", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-11-22 01:20 (HKT) 產生。 */
+var LIVE = { updated: "2026-11-22 01:20", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -101,14 +101,14 @@ var RESULTS = [
   { gw: 10, kickoff: "2026-11-08T14:00:00Z", home: "IPS", away: "BOU", hs: 1, as: 2, venue: "Portman Road", att: 29396, goals: [ { p: "Evanilson", t: "BOU", min: "5" }, { p: "Leif Davis", t: "IPS", min: "46", og: true }, { p: "Jack Clarke", t: "IPS", min: "73", pen: true } ] },
   { gw: 10, kickoff: "2026-11-08T14:00:00Z", home: "SUN", away: "CHE", hs: 1, as: 0, venue: "Stadium of Light", att: 46388, goals: [ { p: "Enzo Le Fée", t: "SUN", min: "36", pen: true } ] },
   { gw: 10, kickoff: "2026-11-08T16:30:00Z", home: "MUN", away: "AVL", hs: 4, as: 4, venue: "Old Trafford", att: 74149, goals: [ { p: "Alysson", t: "AVL", min: "1" }, { p: "Nicolas Jackson", t: "AVL", min: "4" }, { p: "Bruno Fernandes", t: "MUN", min: "16", pen: true }, { p: "Youri Tielemans", t: "MUN", min: "44" }, { p: "John McGinn", t: "AVL", min: "48", pen: true }, { p: "Leon Goretzka", t: "AVL", min: "53" }, { p: "Joshua Zirkzee", t: "MUN", min: "90+2" }, { p: "Patrick Dorgu", t: "MUN", min: "90+6" } ] },
+  { gw: 11, kickoff: "2026-11-21T12:30:00Z", home: "MCI", away: "FUL", hs: 1, as: 1, venue: "Etihad Stadium", att: null, goals: [ { p: "Rodrigo Muniz", t: "FUL", min: "16" }, { p: "Elliot Anderson", t: "MCI", min: "57" } ] },
+  { gw: 11, kickoff: "2026-11-21T15:00:00Z", home: "AVL", away: "SUN", hs: 0, as: 0, venue: "Villa Park", att: 36701, goals: [  ] },
+  { gw: 11, kickoff: "2026-11-21T15:00:00Z", home: "BOU", away: "NFO", hs: 2, as: 0, venue: "Vitality Stadium", att: 12067, goals: [ { p: "Evanilson", t: "BOU", min: "19" }, { p: "Justin Kluivert", t: "BOU", min: "45+3" } ] },
+  { gw: 11, kickoff: "2026-11-21T15:00:00Z", home: "CHE", away: "LEE", hs: 1, as: 4, venue: "Stamford Bridge", att: 39573, goals: [ { p: "Emmanuel Emegha", t: "CHE", min: "25" }, { p: "Noah Okafor", t: "LEE", min: "28" }, { p: "Dominic Calvert-Lewin", t: "LEE", min: "53", pen: true }, { p: "Noah Okafor", t: "LEE", min: "58" }, { p: "Brenden Aaronson", t: "LEE", min: "90+1" } ] },
+  { gw: 11, kickoff: "2026-11-21T15:00:00Z", home: "COV", away: "CRY", hs: 3, as: 2, venue: "Coventry Building Society Arena", att: 31209, goals: [ { p: "Taiwo Awoniyi", t: "COV", min: "5" }, { p: "Yéremy Pino", t: "CRY", min: "13" }, { p: "Tatsuhiro Sakamoto", t: "COV", min: "30" }, { p: "Jørgen Strand Larsen", t: "CRY", min: "45+1" }, { p: "Dwight McNeil", t: "CRY", min: "85", og: true } ] },
+  { gw: 11, kickoff: "2026-11-21T15:00:00Z", home: "TOT", away: "IPS", hs: 2, as: 0, venue: "Tottenham Hotspur Stadium", att: null, goals: [ { p: "Luca Williams-Barnett", t: "TOT", min: "15" }, { p: "Dominic Solanke", t: "TOT", min: "51" } ] },
 ];
 var FIXTURES = [
-  { gw: 11, kickoff: "2026-11-21T12:30:00Z", home: "MCI", away: "FUL", venue: "Etihad Stadium" },
-  { gw: 11, kickoff: "2026-11-21T15:00:00Z", home: "AVL", away: "SUN", venue: "Villa Park" },
-  { gw: 11, kickoff: "2026-11-21T15:00:00Z", home: "BOU", away: "NFO", venue: "Vitality Stadium" },
-  { gw: 11, kickoff: "2026-11-21T15:00:00Z", home: "CHE", away: "LEE", venue: "Stamford Bridge" },
-  { gw: 11, kickoff: "2026-11-21T15:00:00Z", home: "COV", away: "CRY", venue: "Coventry Building Society Arena" },
-  { gw: 11, kickoff: "2026-11-21T15:00:00Z", home: "TOT", away: "IPS", venue: "Tottenham Hotspur Stadium" },
   { gw: 11, kickoff: "2026-11-21T17:30:00Z", home: "NEW", away: "ARS", venue: "St. James' Park" },
   { gw: 11, kickoff: "2026-11-22T14:00:00Z", home: "HUL", away: "BHA", venue: "The MKM Stadium" },
   { gw: 11, kickoff: "2026-11-22T16:30:00Z", home: "LIV", away: "MUN", venue: "Anfield", featured: true },
@@ -385,6 +385,8 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
+  { id: "G58jZ9FHQoo", title: "雷獅要更加好 / 主力消耗比例全歐最高？/ 告別犯罪名將￼-傑出阿仙奴21/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-21T14:23:31Z" },
+  { id: "UCIXm6RlfsU", title: "紐卡素 vs 阿仙奴-傑出阿仙奴Youtube Live--聲音直播球迷交流 22/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-21T13:53:32Z" },
   { id: "01sFZm0OO6I", title: "續約，也可以不續約，有那位要忍痛割愛？ / 高安基老闆以阿仙奴作抵押借貸-傑出阿仙奴20/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-20T15:55:56Z" },
   { id: "zyVFOgetRaI", title: "阿仙奴數據統計有隱憂？-傑出阿仙奴18/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-18T17:56:52Z" },
   { id: "Bg6BEuXOcNo", title: "罪與罰-英超董事被114反咬，需要受到保護-文傑講波經18/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-18T16:12:15Z" },
@@ -395,8 +397,6 @@ var VIDEOS = [
   { id: "8nsgWxR8ZOo", title: "曼聯4:4阿士東維拉/ 曼市打吡下季英冠見？-文傑講波經09/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-09T14:08:49Z" },
   { id: "ygfwJQEEXUo", title: "阿仙奴 vs 侯城-傑出阿仙奴Youtube Live--聲音直播球迷交流 07/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-07T17:51:44Z" },
   { id: "Xm2MQtEf_fU", title: "C 7國家隊謝幕-文傑講波經06/11/26 #廣東話 #足球評論 #袁文傑 # C朗", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-06T13:25:25Z" },
-  { id: "npoFn7hIhbg", title: "西乙前鋒陣亡事件 / 其他陣亡事件 / 不是殺人犯-文傑講波經04/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-04T13:46:39Z" },
-  { id: "-YcjU0GUvuk", title: "利物浦0:1阿仙奴 / 阿仙奴已打下阿迪達烙印/ 利物浦～般尼茅夫化-傑出阿仙奴&文傑講波經 02/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-02T15:45:26Z" },
 ];
 var ASSISTS = [
   { n: "Declan Rice", t: "ARS", v: 5 },
