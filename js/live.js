@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-11-23 02:26 (HKT) 產生。 */
-var LIVE = { updated: "2026-11-23 02:26", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-11-23 08:10 (HKT) 產生。 */
+var LIVE = { updated: "2026-11-23 08:10", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -385,7 +385,8 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
-  { id: "ojwuyQfvLMg", title: "利物浦 vs 曼聯-文傑講波經Youtube Live--聲音直播球迷交流 23/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-22T09:22:06Z" },
+  { id: "MURkOyFF4Kw", title: "（賽後評）￼紐卡素2:2阿仙奴/ FIT馬/ 結構問題被打亂節奏/ 本應贏得精彩卻和得驚險-傑出阿仙奴23/11/26 #廣東話 #足球評論 #袁文傑 #阿仙奴 #紐卡素 ￼", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-22T19:48:03Z" },
+  { id: "ojwuyQfvLMg", title: "利物浦 vs 曼聯-文傑講波經Youtube Live--聲音直播球迷交流 23/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-22T18:35:44Z" },
   { id: "UCIXm6RlfsU", title: "紐卡素 vs 阿仙奴-傑出阿仙奴Youtube Live--聲音直播球迷交流 22/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-21T20:07:11Z" },
   { id: "G58jZ9FHQoo", title: "雷獅要更加好 / 主力消耗比例全歐最高？/ 告別犯罪名將￼-傑出阿仙奴21/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-21T14:23:31Z" },
   { id: "01sFZm0OO6I", title: "續約，也可以不續約，有那位要忍痛割愛？ / 高安基老闆以阿仙奴作抵押借貸-傑出阿仙奴20/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-20T15:55:56Z" },
@@ -396,7 +397,6 @@ var VIDEOS = [
   { id: "u6kK7IVqKDc", title: "世界級中場變奏 /一年時間理解阿迪達-傑出阿仙奴11/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-11T13:33:24Z" },
   { id: "JwcQvL2Y558", title: "18分奇跡逆轉奪冠/ 成都蓉城絕望崩潰/ 大連足球等了21年-文傑講波經 10/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-10T13:17:45Z" },
   { id: "8nsgWxR8ZOo", title: "曼聯4:4阿士東維拉/ 曼市打吡下季英冠見？-文傑講波經09/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-09T14:08:49Z" },
-  { id: "ygfwJQEEXUo", title: "阿仙奴 vs 侯城-傑出阿仙奴Youtube Live--聲音直播球迷交流 07/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-07T17:51:44Z" },
 ];
 var ASSISTS = [
   { n: "Declan Rice", t: "ARS", v: 5 },
