@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-11-28 09:25 (HKT) 產生。 */
-var LIVE = { updated: "2026-11-28 09:25", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-11-29 02:49 (HKT) 產生。 */
+var LIVE = { updated: "2026-11-29 02:49", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -112,11 +112,11 @@ var RESULTS = [
   { gw: 11, kickoff: "2026-11-22T16:30:00Z", home: "LIV", away: "MUN", hs: 4, as: 0, venue: "Anfield", att: null, goals: [ { p: "Dominik Szoboszlai", t: "LIV", min: "10" }, { p: "Florian Wirtz", t: "LIV", min: "13" }, { p: "Rio Ngumoha", t: "LIV", min: "66" }, { p: "Víctor Muñoz", t: "LIV", min: "82" } ] },
   { gw: 11, kickoff: "2026-11-23T20:00:00Z", home: "BRE", away: "EVE", hs: 4, as: 0, venue: "Gtech Community Stadium", att: 17168, goals: [ { p: "Keane Lewis-Potter", t: "BRE", min: "23" }, { p: "Keane Lewis-Potter", t: "BRE", min: "25" }, { p: "Vitaly Janelt", t: "BRE", min: "67" }, { p: "Fábio Carvalho", t: "BRE", min: "90" } ] },
   { gw: 12, kickoff: "2026-11-27T20:00:00Z", home: "NFO", away: "CHE", hs: 3, as: 2, venue: "The City Ground", att: 30851, goals: [ { p: "Igor Jesus", t: "NFO", min: "5" }, { p: "Morgan Gibbs-White", t: "NFO", min: "51", pen: true }, { p: "Emmanuel Emegha", t: "CHE", min: "54" }, { p: "Morgan Gibbs-White", t: "NFO", min: "72" }, { p: "Emmanuel Emegha", t: "CHE", min: "89" } ] },
+  { gw: 12, kickoff: "2026-11-28T15:00:00Z", home: "LEE", away: "COV", hs: 3, as: 0, venue: "Elland Road", att: 36896, goals: [ { p: "Dominic Calvert-Lewin", t: "LEE", min: "40" }, { p: "Sean Longstaff", t: "LEE", min: "45" }, { p: "Sean Longstaff", t: "LEE", min: "66" } ] },
+  { gw: 12, kickoff: "2026-11-28T15:00:00Z", home: "MUN", away: "BRE", hs: 0, as: 4, venue: "Old Trafford", att: 74026, goals: [ { p: "Callum Wilson", t: "BRE", min: "19" }, { p: "Callum Wilson", t: "BRE", min: "32" }, { p: "Kristoffer Ajer", t: "BRE", min: "82" }, { p: "Kevin Schade", t: "BRE", min: "90+1" } ] },
 ];
 var FIXTURES = [
-  { gw: 12, kickoff: "2026-11-28T15:00:00Z", home: "LEE", away: "COV", venue: "Elland Road" },
-  { gw: 12, kickoff: "2026-11-28T15:00:00Z", home: "MUN", away: "BRE", venue: "Old Trafford" },
-  { gw: 12, kickoff: "2026-11-28T17:30:00Z", home: "IPS", away: "AVL", venue: "Portman Road" },
+  { gw: 12, kickoff: "2026-11-28T17:30:00Z", home: "IPS", away: "AVL", venue: "Portman Road", live: true, hs: 2, as: 2, clock: "60'00" },
   { gw: 12, kickoff: "2026-11-29T12:00:00Z", home: "EVE", away: "LIV", venue: "Hill Dickinson Stadium", featured: true },
   { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "BHA", away: "NEW", venue: "American Express Stadium" },
   { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "CRY", away: "HUL", venue: "Selhurst Park" },
@@ -385,6 +385,7 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
+  { id: "StGBOtHfjiE", title: "迎戰曼城預測/￼漂亮地「和」/阿仙奴1:1多蒙特/￼仍要欣賞進攻變化及注意進攻問題/轉會消息￼-傑出阿仙奴28/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-28T18:30:06Z" },
   { id: "VHXpll_3Btc", title: "梅斯亞拿身體有隱疾冇早講？ / 拜仁高層直情想減你工資/ 合約上道德事件-文傑講波經24/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-24T17:01:30Z" },
   { id: "MURkOyFF4Kw", title: "（賽後評）￼紐卡素2:2阿仙奴/ FIT馬/ 結構問題被打亂節奏/ 本應贏得精彩卻和得驚險-傑出阿仙奴23/11/26 #廣東話 #足球評論 #袁文傑 #阿仙奴 #紐卡素 ￼", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-22T19:48:03Z" },
   { id: "ojwuyQfvLMg", title: "利物浦 vs 曼聯-文傑講波經Youtube Live--聲音直播球迷交流 23/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-22T18:35:44Z" },
@@ -396,7 +397,6 @@ var VIDEOS = [
   { id: "eapUR6K3jSE", title: "曼聯沉淪記EP……-拉爵計劃沉沒 / B費續唔續？-￼文傑講波經18/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-18T15:24:51Z" },
   { id: "rEdIhKSXb5w", title: "曼聯沉淪記EP07-普捷天奴拯救曼聯不再沉淪 / 抑或是又再一次沉淪？ / 還肥普心願 -文傑講波經 14/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-14T13:17:56Z" },
   { id: "u6kK7IVqKDc", title: "世界級中場變奏 /一年時間理解阿迪達-傑出阿仙奴11/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-11T13:33:24Z" },
-  { id: "JwcQvL2Y558", title: "18分奇跡逆轉奪冠/ 成都蓉城絕望崩潰/ 大連足球等了21年-文傑講波經 10/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-10T13:17:45Z" },
 ];
 var ASSISTS = [
   { n: "Declan Rice", t: "ARS", v: 5 },
@@ -404,9 +404,9 @@ var ASSISTS = [
   { n: "Bradley Barcola", t: "LIV", v: 4 },
   { n: "Evanilson", t: "BOU", v: 4 },
   { n: "Pascal Groß", t: "BHA", v: 4 },
+  { n: "Johan Manzambi", t: "AVL", v: 4 },
   { n: "John McGinn", t: "AVL", v: 4 },
   { n: "Florian Wirtz", t: "LIV", v: 4 },
   { n: "Mohamed Belloumi", t: "HUL", v: 3 },
   { n: "Maxim De Cuyper", t: "BHA", v: 3 },
-  { n: "Cody Gakpo", t: "LIV", v: 3 },
 ];
