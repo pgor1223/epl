@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-11-25 01:29 (HKT) 產生。 */
-var LIVE = { updated: "2026-11-25 01:29", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-11-28 09:25 (HKT) 產生。 */
+var LIVE = { updated: "2026-11-28 09:25", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -111,9 +111,9 @@ var RESULTS = [
   { gw: 11, kickoff: "2026-11-22T14:00:00Z", home: "HUL", away: "BHA", hs: 2, as: 0, venue: "The MKM Stadium", att: 24461, goals: [ { p: "Oliver McBurnie", t: "HUL", min: "90+2" }, { p: "Oliver McBurnie", t: "HUL", min: "90+5" } ] },
   { gw: 11, kickoff: "2026-11-22T16:30:00Z", home: "LIV", away: "MUN", hs: 4, as: 0, venue: "Anfield", att: null, goals: [ { p: "Dominik Szoboszlai", t: "LIV", min: "10" }, { p: "Florian Wirtz", t: "LIV", min: "13" }, { p: "Rio Ngumoha", t: "LIV", min: "66" }, { p: "Víctor Muñoz", t: "LIV", min: "82" } ] },
   { gw: 11, kickoff: "2026-11-23T20:00:00Z", home: "BRE", away: "EVE", hs: 4, as: 0, venue: "Gtech Community Stadium", att: 17168, goals: [ { p: "Keane Lewis-Potter", t: "BRE", min: "23" }, { p: "Keane Lewis-Potter", t: "BRE", min: "25" }, { p: "Vitaly Janelt", t: "BRE", min: "67" }, { p: "Fábio Carvalho", t: "BRE", min: "90" } ] },
+  { gw: 12, kickoff: "2026-11-27T20:00:00Z", home: "NFO", away: "CHE", hs: 3, as: 2, venue: "The City Ground", att: 30851, goals: [ { p: "Igor Jesus", t: "NFO", min: "5" }, { p: "Morgan Gibbs-White", t: "NFO", min: "51", pen: true }, { p: "Emmanuel Emegha", t: "CHE", min: "54" }, { p: "Morgan Gibbs-White", t: "NFO", min: "72" }, { p: "Emmanuel Emegha", t: "CHE", min: "89" } ] },
 ];
 var FIXTURES = [
-  { gw: 12, kickoff: "2026-11-27T20:00:00Z", home: "NFO", away: "CHE", venue: "The City Ground" },
   { gw: 12, kickoff: "2026-11-28T15:00:00Z", home: "LEE", away: "COV", venue: "Elland Road" },
   { gw: 12, kickoff: "2026-11-28T15:00:00Z", home: "MUN", away: "BRE", venue: "Old Trafford" },
   { gw: 12, kickoff: "2026-11-28T17:30:00Z", home: "IPS", away: "AVL", venue: "Portman Road" },
