@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-11-29 08:27 (HKT) 產生。 */
-var LIVE = { updated: "2026-11-29 08:27", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-11-30 01:40 (HKT) 產生。 */
+var LIVE = { updated: "2026-11-30 01:40", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -115,14 +115,14 @@ var RESULTS = [
   { gw: 12, kickoff: "2026-11-28T15:00:00Z", home: "LEE", away: "COV", hs: 3, as: 0, venue: "Elland Road", att: 36896, goals: [ { p: "Dominic Calvert-Lewin", t: "LEE", min: "40" }, { p: "Sean Longstaff", t: "LEE", min: "45" }, { p: "Sean Longstaff", t: "LEE", min: "66" } ] },
   { gw: 12, kickoff: "2026-11-28T15:00:00Z", home: "MUN", away: "BRE", hs: 0, as: 4, venue: "Old Trafford", att: 74026, goals: [ { p: "Callum Wilson", t: "BRE", min: "19" }, { p: "Callum Wilson", t: "BRE", min: "32" }, { p: "Kristoffer Ajer", t: "BRE", min: "82" }, { p: "Kevin Schade", t: "BRE", min: "90+1" } ] },
   { gw: 12, kickoff: "2026-11-28T17:30:00Z", home: "IPS", away: "AVL", hs: 2, as: 2, venue: "Portman Road", att: 29158, goals: [ { p: "Alysson", t: "AVL", min: "16" }, { p: "Emersonn", t: "IPS", min: "18" }, { p: "João Gomes", t: "AVL", min: "26" }, { p: "Leif Davis", t: "IPS", min: "56" } ] },
+  { gw: 12, kickoff: "2026-11-29T12:00:00Z", home: "EVE", away: "LIV", hs: 1, as: 1, venue: "Hill Dickinson Stadium", att: 52681, goals: [ { p: "Dominik Szoboszlai", t: "LIV", min: "5" }, { p: "Jeremie Frimpong", t: "LIV", min: "25", og: true } ] },
+  { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "BHA", away: "NEW", hs: 0, as: 1, venue: "American Express Stadium", att: null, goals: [ { p: "Harvey Barnes", t: "NEW", min: "8", pen: true } ] },
+  { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "CRY", away: "HUL", hs: 2, as: 3, venue: "Selhurst Park", att: null, goals: [ { p: "Oliver McBurnie", t: "HUL", min: "38" }, { p: "Sorba Thomas", t: "HUL", min: "48" }, { p: "Regan Slater", t: "HUL", min: "80" }, { p: "Jørgen Strand Larsen", t: "CRY", min: "90" }, { p: "Adam Wharton", t: "CRY", min: "90+5" } ] },
+  { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "FUL", away: "BOU", hs: 1, as: 2, venue: "Craven Cottage", att: 27331, goals: [ { p: "Marcus Tavernier", t: "BOU", min: "21" }, { p: "Rodrigo Muniz", t: "FUL", min: "28", pen: true }, { p: "Justin Kluivert", t: "BOU", min: "62" } ] },
+  { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "SUN", away: "TOT", hs: 0, as: 2, venue: "Stadium of Light", att: null, goals: [ { p: "James Maddison", t: "TOT", min: "35" }, { p: "James Maddison", t: "TOT", min: "70" } ] },
 ];
 var FIXTURES = [
-  { gw: 12, kickoff: "2026-11-29T12:00:00Z", home: "EVE", away: "LIV", venue: "Hill Dickinson Stadium", featured: true },
-  { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "BHA", away: "NEW", venue: "American Express Stadium" },
-  { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "CRY", away: "HUL", venue: "Selhurst Park" },
-  { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "FUL", away: "BOU", venue: "Craven Cottage" },
-  { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "SUN", away: "TOT", venue: "Stadium of Light" },
-  { gw: 12, kickoff: "2026-11-29T16:30:00Z", home: "ARS", away: "MCI", venue: "Emirates Stadium", featured: true },
+  { gw: 12, kickoff: "2026-11-29T16:30:00Z", home: "ARS", away: "MCI", venue: "Emirates Stadium", featured: true, live: true, hs: 1, as: 2, clock: "50'00" },
   { gw: 13, kickoff: "2026-12-01T20:00:00Z", home: "COV", away: "IPS", venue: "Coventry Building Society Arena" },
   { gw: 13, kickoff: "2026-12-02T19:30:00Z", home: "CHE", away: "CRY", venue: "Stamford Bridge" },
   { gw: 13, kickoff: "2026-12-02T19:30:00Z", home: "HUL", away: "NFO", venue: "The MKM Stadium" },
@@ -385,6 +385,8 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
+  { id: "97yX4_YqD7w", title: "（始終都要）曼聯沉淪記EP09-打破下限、防守亂咁嚟/ 肥普一開始已沉淪因為脱節？/慘痛一役仍有亮點？-文傑講波經29/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-29T15:30:23Z" },
+  { id: "UsU7CcAJrE4", title: "阿仙奴 vs 曼城-傑出阿仙奴Youtube Live--聲音直播球迷交流 30/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-29T08:53:11Z" },
   { id: "StGBOtHfjiE", title: "迎戰曼城預測/￼漂亮地「和」/阿仙奴1:1多蒙特/￼仍要欣賞進攻變化及注意進攻問題/轉會消息￼-傑出阿仙奴28/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-28T18:30:06Z" },
   { id: "VHXpll_3Btc", title: "梅斯亞拿身體有隱疾冇早講？ / 拜仁高層直情想減你工資/ 合約上道德事件-文傑講波經24/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-24T17:01:30Z" },
   { id: "MURkOyFF4Kw", title: "（賽後評）￼紐卡素2:2阿仙奴/ FIT馬/ 結構問題被打亂節奏/ 本應贏得精彩卻和得驚險-傑出阿仙奴23/11/26 #廣東話 #足球評論 #袁文傑 #阿仙奴 #紐卡素 ￼", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-22T19:48:03Z" },
@@ -395,18 +397,16 @@ var VIDEOS = [
   { id: "zyVFOgetRaI", title: "阿仙奴數據統計有隱憂？-傑出阿仙奴18/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-18T17:56:52Z" },
   { id: "Bg6BEuXOcNo", title: "罪與罰-英超董事被114反咬，需要受到保護-文傑講波經18/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-18T16:12:15Z" },
   { id: "eapUR6K3jSE", title: "曼聯沉淪記EP……-拉爵計劃沉沒 / B費續唔續？-￼文傑講波經18/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-18T15:24:51Z" },
-  { id: "rEdIhKSXb5w", title: "曼聯沉淪記EP07-普捷天奴拯救曼聯不再沉淪 / 抑或是又再一次沉淪？ / 還肥普心願 -文傑講波經 14/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-14T13:17:56Z" },
-  { id: "u6kK7IVqKDc", title: "世界級中場變奏 /一年時間理解阿迪達-傑出阿仙奴11/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-11T13:33:24Z" },
 ];
 var ASSISTS = [
+  { n: "Evanilson", t: "BOU", v: 5 },
   { n: "Declan Rice", t: "ARS", v: 5 },
+  { n: "Florian Wirtz", t: "LIV", v: 5 },
   { n: "Jaidon Anthony", t: "BRE", v: 4 },
   { n: "Bradley Barcola", t: "LIV", v: 4 },
-  { n: "Evanilson", t: "BOU", v: 4 },
   { n: "Pascal Groß", t: "BHA", v: 4 },
+  { n: "Josko Gvardiol", t: "MCI", v: 4 },
   { n: "Johan Manzambi", t: "AVL", v: 4 },
   { n: "John McGinn", t: "AVL", v: 4 },
-  { n: "Florian Wirtz", t: "LIV", v: 4 },
   { n: "Mohamed Belloumi", t: "HUL", v: 3 },
-  { n: "Maxim De Cuyper", t: "BHA", v: 3 },
 ];
