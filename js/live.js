@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-11-29 02:49 (HKT) 產生。 */
-var LIVE = { updated: "2026-11-29 02:49", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-11-29 08:27 (HKT) 產生。 */
+var LIVE = { updated: "2026-11-29 08:27", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -114,9 +114,9 @@ var RESULTS = [
   { gw: 12, kickoff: "2026-11-27T20:00:00Z", home: "NFO", away: "CHE", hs: 3, as: 2, venue: "The City Ground", att: 30851, goals: [ { p: "Igor Jesus", t: "NFO", min: "5" }, { p: "Morgan Gibbs-White", t: "NFO", min: "51", pen: true }, { p: "Emmanuel Emegha", t: "CHE", min: "54" }, { p: "Morgan Gibbs-White", t: "NFO", min: "72" }, { p: "Emmanuel Emegha", t: "CHE", min: "89" } ] },
   { gw: 12, kickoff: "2026-11-28T15:00:00Z", home: "LEE", away: "COV", hs: 3, as: 0, venue: "Elland Road", att: 36896, goals: [ { p: "Dominic Calvert-Lewin", t: "LEE", min: "40" }, { p: "Sean Longstaff", t: "LEE", min: "45" }, { p: "Sean Longstaff", t: "LEE", min: "66" } ] },
   { gw: 12, kickoff: "2026-11-28T15:00:00Z", home: "MUN", away: "BRE", hs: 0, as: 4, venue: "Old Trafford", att: 74026, goals: [ { p: "Callum Wilson", t: "BRE", min: "19" }, { p: "Callum Wilson", t: "BRE", min: "32" }, { p: "Kristoffer Ajer", t: "BRE", min: "82" }, { p: "Kevin Schade", t: "BRE", min: "90+1" } ] },
+  { gw: 12, kickoff: "2026-11-28T17:30:00Z", home: "IPS", away: "AVL", hs: 2, as: 2, venue: "Portman Road", att: 29158, goals: [ { p: "Alysson", t: "AVL", min: "16" }, { p: "Emersonn", t: "IPS", min: "18" }, { p: "João Gomes", t: "AVL", min: "26" }, { p: "Leif Davis", t: "IPS", min: "56" } ] },
 ];
 var FIXTURES = [
-  { gw: 12, kickoff: "2026-11-28T17:30:00Z", home: "IPS", away: "AVL", venue: "Portman Road", live: true, hs: 2, as: 2, clock: "60'00" },
   { gw: 12, kickoff: "2026-11-29T12:00:00Z", home: "EVE", away: "LIV", venue: "Hill Dickinson Stadium", featured: true },
   { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "BHA", away: "NEW", venue: "American Express Stadium" },
   { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "CRY", away: "HUL", venue: "Selhurst Park" },
