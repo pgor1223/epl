@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-11-30 01:40 (HKT) 產生。 */
-var LIVE = { updated: "2026-11-30 01:40", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-11-30 07:57 (HKT) 產生。 */
+var LIVE = { updated: "2026-11-30 07:57", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -120,9 +120,9 @@ var RESULTS = [
   { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "CRY", away: "HUL", hs: 2, as: 3, venue: "Selhurst Park", att: null, goals: [ { p: "Oliver McBurnie", t: "HUL", min: "38" }, { p: "Sorba Thomas", t: "HUL", min: "48" }, { p: "Regan Slater", t: "HUL", min: "80" }, { p: "Jørgen Strand Larsen", t: "CRY", min: "90" }, { p: "Adam Wharton", t: "CRY", min: "90+5" } ] },
   { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "FUL", away: "BOU", hs: 1, as: 2, venue: "Craven Cottage", att: 27331, goals: [ { p: "Marcus Tavernier", t: "BOU", min: "21" }, { p: "Rodrigo Muniz", t: "FUL", min: "28", pen: true }, { p: "Justin Kluivert", t: "BOU", min: "62" } ] },
   { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "SUN", away: "TOT", hs: 0, as: 2, venue: "Stadium of Light", att: null, goals: [ { p: "James Maddison", t: "TOT", min: "35" }, { p: "James Maddison", t: "TOT", min: "70" } ] },
+  { gw: 12, kickoff: "2026-11-29T16:30:00Z", home: "ARS", away: "MCI", hs: 2, as: 2, venue: "Emirates Stadium", att: 60243, goals: [ { p: "Erling Haaland", t: "MCI", min: "34" }, { p: "Kai Havertz", t: "ARS", min: "40" }, { p: "Enzo Fernández", t: "MCI", min: "48" }, { p: "Jurriën Timber", t: "ARS", min: "83" } ] },
 ];
 var FIXTURES = [
-  { gw: 12, kickoff: "2026-11-29T16:30:00Z", home: "ARS", away: "MCI", venue: "Emirates Stadium", featured: true, live: true, hs: 1, as: 2, clock: "50'00" },
   { gw: 13, kickoff: "2026-12-01T20:00:00Z", home: "COV", away: "IPS", venue: "Coventry Building Society Arena" },
   { gw: 13, kickoff: "2026-12-02T19:30:00Z", home: "CHE", away: "CRY", venue: "Stamford Bridge" },
   { gw: 13, kickoff: "2026-12-02T19:30:00Z", home: "HUL", away: "NFO", venue: "The MKM Stadium" },
@@ -385,8 +385,8 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
+  { id: "UsU7CcAJrE4", title: "阿仙奴 vs 曼城-傑出阿仙奴Youtube Live--聲音直播球迷交流 30/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-29T19:07:03Z" },
   { id: "97yX4_YqD7w", title: "（始終都要）曼聯沉淪記EP09-打破下限、防守亂咁嚟/ 肥普一開始已沉淪因為脱節？/慘痛一役仍有亮點？-文傑講波經29/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-29T15:30:23Z" },
-  { id: "UsU7CcAJrE4", title: "阿仙奴 vs 曼城-傑出阿仙奴Youtube Live--聲音直播球迷交流 30/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-29T08:53:11Z" },
   { id: "StGBOtHfjiE", title: "迎戰曼城預測/￼漂亮地「和」/阿仙奴1:1多蒙特/￼仍要欣賞進攻變化及注意進攻問題/轉會消息￼-傑出阿仙奴28/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-28T18:30:06Z" },
   { id: "VHXpll_3Btc", title: "梅斯亞拿身體有隱疾冇早講？ / 拜仁高層直情想減你工資/ 合約上道德事件-文傑講波經24/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-24T17:01:30Z" },
   { id: "MURkOyFF4Kw", title: "（賽後評）￼紐卡素2:2阿仙奴/ FIT馬/ 結構問題被打亂節奏/ 本應贏得精彩卻和得驚險-傑出阿仙奴23/11/26 #廣東話 #足球評論 #袁文傑 #阿仙奴 #紐卡素 ￼", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-22T19:48:03Z" },
