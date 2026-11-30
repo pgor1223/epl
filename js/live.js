@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-11-30 07:57 (HKT) 產生。 */
-var LIVE = { updated: "2026-11-30 07:57", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-01 05:13 (HKT) 產生。 */
+var LIVE = { updated: "2026-12-01 05:13", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -116,8 +116,8 @@ var RESULTS = [
   { gw: 12, kickoff: "2026-11-28T15:00:00Z", home: "MUN", away: "BRE", hs: 0, as: 4, venue: "Old Trafford", att: 74026, goals: [ { p: "Callum Wilson", t: "BRE", min: "19" }, { p: "Callum Wilson", t: "BRE", min: "32" }, { p: "Kristoffer Ajer", t: "BRE", min: "82" }, { p: "Kevin Schade", t: "BRE", min: "90+1" } ] },
   { gw: 12, kickoff: "2026-11-28T17:30:00Z", home: "IPS", away: "AVL", hs: 2, as: 2, venue: "Portman Road", att: 29158, goals: [ { p: "Alysson", t: "AVL", min: "16" }, { p: "Emersonn", t: "IPS", min: "18" }, { p: "João Gomes", t: "AVL", min: "26" }, { p: "Leif Davis", t: "IPS", min: "56" } ] },
   { gw: 12, kickoff: "2026-11-29T12:00:00Z", home: "EVE", away: "LIV", hs: 1, as: 1, venue: "Hill Dickinson Stadium", att: 52681, goals: [ { p: "Dominik Szoboszlai", t: "LIV", min: "5" }, { p: "Jeremie Frimpong", t: "LIV", min: "25", og: true } ] },
-  { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "BHA", away: "NEW", hs: 0, as: 1, venue: "American Express Stadium", att: null, goals: [ { p: "Harvey Barnes", t: "NEW", min: "8", pen: true } ] },
-  { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "CRY", away: "HUL", hs: 2, as: 3, venue: "Selhurst Park", att: null, goals: [ { p: "Oliver McBurnie", t: "HUL", min: "38" }, { p: "Sorba Thomas", t: "HUL", min: "48" }, { p: "Regan Slater", t: "HUL", min: "80" }, { p: "Jørgen Strand Larsen", t: "CRY", min: "90" }, { p: "Adam Wharton", t: "CRY", min: "90+5" } ] },
+  { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "BHA", away: "NEW", hs: 0, as: 1, venue: "American Express Stadium", att: 31759, goals: [ { p: "Harvey Barnes", t: "NEW", min: "8", pen: true } ] },
+  { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "CRY", away: "HUL", hs: 2, as: 3, venue: "Selhurst Park", att: 25035, goals: [ { p: "Oliver McBurnie", t: "HUL", min: "38" }, { p: "Sorba Thomas", t: "HUL", min: "48" }, { p: "Regan Slater", t: "HUL", min: "80" }, { p: "Jørgen Strand Larsen", t: "CRY", min: "90" }, { p: "Adam Wharton", t: "CRY", min: "90+5" } ] },
   { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "FUL", away: "BOU", hs: 1, as: 2, venue: "Craven Cottage", att: 27331, goals: [ { p: "Marcus Tavernier", t: "BOU", min: "21" }, { p: "Rodrigo Muniz", t: "FUL", min: "28", pen: true }, { p: "Justin Kluivert", t: "BOU", min: "62" } ] },
   { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "SUN", away: "TOT", hs: 0, as: 2, venue: "Stadium of Light", att: null, goals: [ { p: "James Maddison", t: "TOT", min: "35" }, { p: "James Maddison", t: "TOT", min: "70" } ] },
   { gw: 12, kickoff: "2026-11-29T16:30:00Z", home: "ARS", away: "MCI", hs: 2, as: 2, venue: "Emirates Stadium", att: 60243, goals: [ { p: "Erling Haaland", t: "MCI", min: "34" }, { p: "Kai Havertz", t: "ARS", min: "40" }, { p: "Enzo Fernández", t: "MCI", min: "48" }, { p: "Jurriën Timber", t: "ARS", min: "83" } ] },
@@ -385,6 +385,7 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
+  { id: "B3EgNWKD2Fc", title: "(賽後評直播) 阿仙奴2:2曼城-傑出阿仙奴Youtube Live--聲音直播球迷交流 30/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-30T16:41:40Z" },
   { id: "UsU7CcAJrE4", title: "阿仙奴 vs 曼城-傑出阿仙奴Youtube Live--聲音直播球迷交流 30/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-29T19:07:03Z" },
   { id: "97yX4_YqD7w", title: "（始終都要）曼聯沉淪記EP09-打破下限、防守亂咁嚟/ 肥普一開始已沉淪因為脱節？/慘痛一役仍有亮點？-文傑講波經29/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-29T15:30:23Z" },
   { id: "StGBOtHfjiE", title: "迎戰曼城預測/￼漂亮地「和」/阿仙奴1:1多蒙特/￼仍要欣賞進攻變化及注意進攻問題/轉會消息￼-傑出阿仙奴28/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-28T18:30:06Z" },
@@ -396,7 +397,6 @@ var VIDEOS = [
   { id: "01sFZm0OO6I", title: "續約，也可以不續約，有那位要忍痛割愛？ / 高安基老闆以阿仙奴作抵押借貸-傑出阿仙奴20/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-20T15:55:56Z" },
   { id: "zyVFOgetRaI", title: "阿仙奴數據統計有隱憂？-傑出阿仙奴18/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-18T17:56:52Z" },
   { id: "Bg6BEuXOcNo", title: "罪與罰-英超董事被114反咬，需要受到保護-文傑講波經18/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-18T16:12:15Z" },
-  { id: "eapUR6K3jSE", title: "曼聯沉淪記EP……-拉爵計劃沉沒 / B費續唔續？-￼文傑講波經18/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-18T15:24:51Z" },
 ];
 var ASSISTS = [
   { n: "Evanilson", t: "BOU", v: 5 },
