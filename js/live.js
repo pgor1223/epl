@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-01 05:13 (HKT) 產生。 */
-var LIVE = { updated: "2026-12-01 05:13", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-01 18:40 (HKT) 產生。 */
+var LIVE = { updated: "2026-12-01 18:40", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -119,7 +119,7 @@ var RESULTS = [
   { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "BHA", away: "NEW", hs: 0, as: 1, venue: "American Express Stadium", att: 31759, goals: [ { p: "Harvey Barnes", t: "NEW", min: "8", pen: true } ] },
   { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "CRY", away: "HUL", hs: 2, as: 3, venue: "Selhurst Park", att: 25035, goals: [ { p: "Oliver McBurnie", t: "HUL", min: "38" }, { p: "Sorba Thomas", t: "HUL", min: "48" }, { p: "Regan Slater", t: "HUL", min: "80" }, { p: "Jørgen Strand Larsen", t: "CRY", min: "90" }, { p: "Adam Wharton", t: "CRY", min: "90+5" } ] },
   { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "FUL", away: "BOU", hs: 1, as: 2, venue: "Craven Cottage", att: 27331, goals: [ { p: "Marcus Tavernier", t: "BOU", min: "21" }, { p: "Rodrigo Muniz", t: "FUL", min: "28", pen: true }, { p: "Justin Kluivert", t: "BOU", min: "62" } ] },
-  { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "SUN", away: "TOT", hs: 0, as: 2, venue: "Stadium of Light", att: null, goals: [ { p: "James Maddison", t: "TOT", min: "35" }, { p: "James Maddison", t: "TOT", min: "70" } ] },
+  { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "SUN", away: "TOT", hs: 0, as: 2, venue: "Stadium of Light", att: 46223, goals: [ { p: "James Maddison", t: "TOT", min: "35" }, { p: "James Maddison", t: "TOT", min: "70" } ] },
   { gw: 12, kickoff: "2026-11-29T16:30:00Z", home: "ARS", away: "MCI", hs: 2, as: 2, venue: "Emirates Stadium", att: 60243, goals: [ { p: "Erling Haaland", t: "MCI", min: "34" }, { p: "Kai Havertz", t: "ARS", min: "40" }, { p: "Enzo Fernández", t: "MCI", min: "48" }, { p: "Jurriën Timber", t: "ARS", min: "83" } ] },
 ];
 var FIXTURES = [
