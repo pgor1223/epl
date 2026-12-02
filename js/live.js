@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-01 18:40 (HKT) 產生。 */
-var LIVE = { updated: "2026-12-01 18:40", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-02 16:46 (HKT) 產生。 */
+var LIVE = { updated: "2026-12-02 16:46", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -121,9 +121,9 @@ var RESULTS = [
   { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "FUL", away: "BOU", hs: 1, as: 2, venue: "Craven Cottage", att: 27331, goals: [ { p: "Marcus Tavernier", t: "BOU", min: "21" }, { p: "Rodrigo Muniz", t: "FUL", min: "28", pen: true }, { p: "Justin Kluivert", t: "BOU", min: "62" } ] },
   { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "SUN", away: "TOT", hs: 0, as: 2, venue: "Stadium of Light", att: 46223, goals: [ { p: "James Maddison", t: "TOT", min: "35" }, { p: "James Maddison", t: "TOT", min: "70" } ] },
   { gw: 12, kickoff: "2026-11-29T16:30:00Z", home: "ARS", away: "MCI", hs: 2, as: 2, venue: "Emirates Stadium", att: 60243, goals: [ { p: "Erling Haaland", t: "MCI", min: "34" }, { p: "Kai Havertz", t: "ARS", min: "40" }, { p: "Enzo Fernández", t: "MCI", min: "48" }, { p: "Jurriën Timber", t: "ARS", min: "83" } ] },
+  { gw: 13, kickoff: "2026-12-01T20:00:00Z", home: "COV", away: "IPS", hs: 2, as: 0, venue: "Coventry Building Society Arena", att: 29200, goals: [ { p: "Brandon Thomas-Asante", t: "COV", min: "42" }, { p: "Brandon Thomas-Asante", t: "COV", min: "88" } ] },
 ];
 var FIXTURES = [
-  { gw: 13, kickoff: "2026-12-01T20:00:00Z", home: "COV", away: "IPS", venue: "Coventry Building Society Arena" },
   { gw: 13, kickoff: "2026-12-02T19:30:00Z", home: "CHE", away: "CRY", venue: "Stamford Bridge" },
   { gw: 13, kickoff: "2026-12-02T19:30:00Z", home: "HUL", away: "NFO", venue: "The MKM Stadium" },
   { gw: 13, kickoff: "2026-12-02T19:30:00Z", home: "LIV", away: "SUN", venue: "Anfield" },
@@ -385,6 +385,8 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
+  { id: "NMhpEVIxUJ8", title: "果然…Wilcox韋確斯bye bye/ 新總監？曾和普捷天奴合作-文傑講波經02/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-01T17:04:31Z" },
+  { id: "aXNKMOejTUw", title: "《世界球壇超短波》EP19-￼1.4米世界盃/英超和意甲傳播收益比拼/ 班霸都要降班-文傑講波經01/12/26 #廣東話 #足球評論 #袁文傑 #侏儒#世界盃 #英超 #意甲 ￼", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-01T14:36:33Z" },
   { id: "B3EgNWKD2Fc", title: "(賽後評直播) 阿仙奴2:2曼城-傑出阿仙奴Youtube Live--聲音直播球迷交流 30/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-30T16:41:40Z" },
   { id: "UsU7CcAJrE4", title: "阿仙奴 vs 曼城-傑出阿仙奴Youtube Live--聲音直播球迷交流 30/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-29T19:07:03Z" },
   { id: "97yX4_YqD7w", title: "（始終都要）曼聯沉淪記EP09-打破下限、防守亂咁嚟/ 肥普一開始已沉淪因為脱節？/慘痛一役仍有亮點？-文傑講波經29/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-29T15:30:23Z" },
@@ -395,8 +397,6 @@ var VIDEOS = [
   { id: "UCIXm6RlfsU", title: "紐卡素 vs 阿仙奴-傑出阿仙奴Youtube Live--聲音直播球迷交流 22/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-21T20:07:11Z" },
   { id: "G58jZ9FHQoo", title: "雷獅要更加好 / 主力消耗比例全歐最高？/ 告別犯罪名將￼-傑出阿仙奴21/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-21T14:23:31Z" },
   { id: "01sFZm0OO6I", title: "續約，也可以不續約，有那位要忍痛割愛？ / 高安基老闆以阿仙奴作抵押借貸-傑出阿仙奴20/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-20T15:55:56Z" },
-  { id: "zyVFOgetRaI", title: "阿仙奴數據統計有隱憂？-傑出阿仙奴18/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-18T17:56:52Z" },
-  { id: "Bg6BEuXOcNo", title: "罪與罰-英超董事被114反咬，需要受到保護-文傑講波經18/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-18T16:12:15Z" },
 ];
 var ASSISTS = [
   { n: "Evanilson", t: "BOU", v: 5 },
