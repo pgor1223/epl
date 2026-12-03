@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-02 16:46 (HKT) 產生。 */
-var LIVE = { updated: "2026-12-02 16:46", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-03 19:17 (HKT) 產生。 */
+var LIVE = { updated: "2026-12-03 19:17", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -122,16 +122,16 @@ var RESULTS = [
   { gw: 12, kickoff: "2026-11-29T14:05:00Z", home: "SUN", away: "TOT", hs: 0, as: 2, venue: "Stadium of Light", att: 46223, goals: [ { p: "James Maddison", t: "TOT", min: "35" }, { p: "James Maddison", t: "TOT", min: "70" } ] },
   { gw: 12, kickoff: "2026-11-29T16:30:00Z", home: "ARS", away: "MCI", hs: 2, as: 2, venue: "Emirates Stadium", att: 60243, goals: [ { p: "Erling Haaland", t: "MCI", min: "34" }, { p: "Kai Havertz", t: "ARS", min: "40" }, { p: "Enzo Fernández", t: "MCI", min: "48" }, { p: "Jurriën Timber", t: "ARS", min: "83" } ] },
   { gw: 13, kickoff: "2026-12-01T20:00:00Z", home: "COV", away: "IPS", hs: 2, as: 0, venue: "Coventry Building Society Arena", att: 29200, goals: [ { p: "Brandon Thomas-Asante", t: "COV", min: "42" }, { p: "Brandon Thomas-Asante", t: "COV", min: "88" } ] },
+  { gw: 13, kickoff: "2026-12-02T19:30:00Z", home: "CHE", away: "CRY", hs: 2, as: 1, venue: "Stamford Bridge", att: 39270, goals: [ { p: "Jean-Philippe Mateta", t: "CRY", min: "49" }, { p: "Levi Colwill", t: "CHE", min: "90+4" }, { p: "Estêvão", t: "CHE", min: "90+6" } ] },
+  { gw: 13, kickoff: "2026-12-02T19:30:00Z", home: "HUL", away: "NFO", hs: 1, as: 1, venue: "The MKM Stadium", att: 24450, goals: [ { p: "Ryan Yates", t: "NFO", min: "43" }, { p: "Oliver McBurnie", t: "HUL", min: "45+10", pen: true } ] },
+  { gw: 13, kickoff: "2026-12-02T19:30:00Z", home: "LIV", away: "SUN", hs: 2, as: 1, venue: "Anfield", att: 60417, goals: [ { p: "Florian Wirtz", t: "LIV", min: "9" }, { p: "Wilson Isidor", t: "SUN", min: "33" }, { p: "Bradley Barcola", t: "LIV", min: "90+5" } ] },
+  { gw: 13, kickoff: "2026-12-02T19:30:00Z", home: "MCI", away: "LEE", hs: 2, as: 0, venue: "Etihad Stadium", att: 55224, goals: [ { p: "Enzo Fernández", t: "MCI", min: "28" }, { p: "Erling Haaland", t: "MCI", min: "40" } ] },
+  { gw: 13, kickoff: "2026-12-02T20:15:00Z", home: "AVL", away: "EVE", hs: 2, as: 1, venue: "Villa Park", att: 35646, goals: [ { p: "Jake O'Brien", t: "EVE", min: "7" }, { p: "João Gomes", t: "AVL", min: "60" }, { p: "Brian Madjo", t: "AVL", min: "75" } ] },
+  { gw: 13, kickoff: "2026-12-02T20:15:00Z", home: "BOU", away: "BHA", hs: 0, as: 0, venue: "Vitality Stadium", att: 12079, goals: [  ] },
+  { gw: 13, kickoff: "2026-12-02T20:15:00Z", home: "BRE", away: "ARS", hs: 1, as: 1, venue: "Gtech Community Stadium", att: 17109, goals: [ { p: "Eberechi Eze", t: "ARS", min: "29" }, { p: "Dango Ouattara", t: "BRE", min: "88" } ] },
+  { gw: 13, kickoff: "2026-12-02T20:15:00Z", home: "NEW", away: "MUN", hs: 2, as: 1, venue: "St. James' Park", att: 52627, goals: [ { p: "Harvey Barnes", t: "NEW", min: "30" }, { p: "Harvey Barnes", t: "NEW", min: "85" }, { p: "Luke Shaw", t: "MUN", min: "88" } ] },
 ];
 var FIXTURES = [
-  { gw: 13, kickoff: "2026-12-02T19:30:00Z", home: "CHE", away: "CRY", venue: "Stamford Bridge" },
-  { gw: 13, kickoff: "2026-12-02T19:30:00Z", home: "HUL", away: "NFO", venue: "The MKM Stadium" },
-  { gw: 13, kickoff: "2026-12-02T19:30:00Z", home: "LIV", away: "SUN", venue: "Anfield" },
-  { gw: 13, kickoff: "2026-12-02T19:30:00Z", home: "MCI", away: "LEE", venue: "Etihad Stadium" },
-  { gw: 13, kickoff: "2026-12-02T20:15:00Z", home: "AVL", away: "EVE", venue: "Villa Park" },
-  { gw: 13, kickoff: "2026-12-02T20:15:00Z", home: "BOU", away: "BHA", venue: "Vitality Stadium" },
-  { gw: 13, kickoff: "2026-12-02T20:15:00Z", home: "BRE", away: "ARS", venue: "Gtech Community Stadium" },
-  { gw: 13, kickoff: "2026-12-02T20:15:00Z", home: "NEW", away: "MUN", venue: "St. James' Park" },
   { gw: 13, kickoff: "2026-12-03T20:00:00Z", home: "TOT", away: "FUL", venue: "Tottenham Hotspur Stadium" },
   { gw: 14, kickoff: "2026-12-05T12:30:00Z", home: "CHE", away: "LIV", venue: "Stamford Bridge", featured: true },
   { gw: 14, kickoff: "2026-12-05T15:00:00Z", home: "AVL", away: "CRY", venue: "Villa Park" },
@@ -404,9 +404,9 @@ var ASSISTS = [
   { n: "Florian Wirtz", t: "LIV", v: 5 },
   { n: "Jaidon Anthony", t: "BRE", v: 4 },
   { n: "Bradley Barcola", t: "LIV", v: 4 },
+  { n: "Morgan Gibbs-White", t: "NFO", v: 4 },
   { n: "Pascal Groß", t: "BHA", v: 4 },
   { n: "Josko Gvardiol", t: "MCI", v: 4 },
   { n: "Johan Manzambi", t: "AVL", v: 4 },
   { n: "John McGinn", t: "AVL", v: 4 },
-  { n: "Mohamed Belloumi", t: "HUL", v: 3 },
 ];
