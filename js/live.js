@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-05 00:52 (HKT) 產生。 */
-var LIVE = { updated: "2026-12-05 00:52", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-05 07:47 (HKT) 產生。 */
+var LIVE = { updated: "2026-12-05 07:47", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -385,6 +385,7 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
+  { id: "wsO99NSBjQc", title: "轉會大神EP135-熱刺/馬體會/曼聯/巴塞/車路士/PSG. 冬季轉會窗預熱版￼-文傑講波經04/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-04T19:01:45Z" },
   { id: "MyLljGOdRnY", title: "（賽後評）紐卡素2:1曼聯/認清楚「曼亂」-文傑講波經04/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-04T15:50:09Z" },
   { id: "YOLwgFWtOFk", title: "(賽後評）賓福特1:1阿仙奴/問題似乎越來越嚴重？/1月增兵要小心-傑出阿仙奴03/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-03T14:38:31Z" },
   { id: "NMhpEVIxUJ8", title: "果然…Wilcox韋確斯bye bye/ 新總監？曾和普捷天奴合作-文傑講波經02/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-01T17:04:31Z" },
@@ -396,7 +397,6 @@ var VIDEOS = [
   { id: "VHXpll_3Btc", title: "梅斯亞拿身體有隱疾冇早講？ / 拜仁高層直情想減你工資/ 合約上道德事件-文傑講波經24/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-24T17:01:30Z" },
   { id: "MURkOyFF4Kw", title: "（賽後評）￼紐卡素2:2阿仙奴/ FIT馬/ 結構問題被打亂節奏/ 本應贏得精彩卻和得驚險-傑出阿仙奴23/11/26 #廣東話 #足球評論 #袁文傑 #阿仙奴 #紐卡素 ￼", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-22T19:48:03Z" },
   { id: "ojwuyQfvLMg", title: "利物浦 vs 曼聯-文傑講波經Youtube Live--聲音直播球迷交流 23/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-22T18:35:44Z" },
-  { id: "UCIXm6RlfsU", title: "紐卡素 vs 阿仙奴-傑出阿仙奴Youtube Live--聲音直播球迷交流 22/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-21T20:07:11Z" },
 ];
 var ASSISTS = [
   { n: "Evanilson", t: "BOU", v: 5 },
