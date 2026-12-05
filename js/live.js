@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-05 15:27 (HKT) 產生。 */
-var LIVE = { updated: "2026-12-05 15:27", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-06 01:01 (HKT) 產生。 */
+var LIVE = { updated: "2026-12-06 01:01", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -131,13 +131,13 @@ var RESULTS = [
   { gw: 13, kickoff: "2026-12-02T20:15:00Z", home: "BRE", away: "ARS", hs: 1, as: 1, venue: "Gtech Community Stadium", att: 17109, goals: [ { p: "Eberechi Eze", t: "ARS", min: "29" }, { p: "Dango Ouattara", t: "BRE", min: "88" } ] },
   { gw: 13, kickoff: "2026-12-02T20:15:00Z", home: "NEW", away: "MUN", hs: 2, as: 1, venue: "St. James' Park", att: 52627, goals: [ { p: "Harvey Barnes", t: "NEW", min: "30" }, { p: "Harvey Barnes", t: "NEW", min: "85" }, { p: "Luke Shaw", t: "MUN", min: "88" } ] },
   { gw: 13, kickoff: "2026-12-03T20:00:00Z", home: "TOT", away: "FUL", hs: 1, as: 1, venue: "Tottenham Hotspur Stadium", att: 60616, goals: [ { p: "Rodrigo Muniz", t: "FUL", min: "21" }, { p: "Lucas Bergvall", t: "TOT", min: "60" } ] },
+  { gw: 14, kickoff: "2026-12-05T12:30:00Z", home: "CHE", away: "LIV", hs: 3, as: 0, venue: "Stamford Bridge", att: 39619, goals: [ { p: "Moisés Caicedo", t: "CHE", min: "17" }, { p: "Emmanuel Emegha", t: "CHE", min: "82" }, { p: "Estêvão", t: "CHE", min: "87" } ] },
+  { gw: 14, kickoff: "2026-12-05T15:00:00Z", home: "AVL", away: "CRY", hs: 3, as: 3, venue: "Villa Park", att: 36212, goals: [ { p: "Jean-Philippe Mateta", t: "CRY", min: "13" }, { p: "Yéremy Pino", t: "CRY", min: "35" }, { p: "Jean-Philippe Mateta", t: "CRY", min: "42" }, { p: "Alysson", t: "AVL", min: "79" }, { p: "Brian Madjo", t: "AVL", min: "84" }, { p: "Ibrahim Mbaye", t: "AVL", min: "90+5" } ] },
+  { gw: 14, kickoff: "2026-12-05T15:00:00Z", home: "BOU", away: "HUL", hs: 0, as: 2, venue: "Vitality Stadium", att: null, goals: [ { p: "Lucas Gourna-Douath", t: "HUL", min: "29" }, { p: "Mohamed Belloumi", t: "HUL", min: "67" } ] },
+  { gw: 14, kickoff: "2026-12-05T15:00:00Z", home: "LEE", away: "IPS", hs: 2, as: 1, venue: "Elland Road", att: 36724, goals: [ { p: "Dominic Calvert-Lewin", t: "LEE", min: "4" }, { p: "Florentino", t: "IPS", min: "68" }, { p: "Dominic Calvert-Lewin", t: "LEE", min: "90+1" } ] },
 ];
 var FIXTURES = [
-  { gw: 14, kickoff: "2026-12-05T12:30:00Z", home: "CHE", away: "LIV", venue: "Stamford Bridge", featured: true },
-  { gw: 14, kickoff: "2026-12-05T15:00:00Z", home: "AVL", away: "CRY", venue: "Villa Park" },
-  { gw: 14, kickoff: "2026-12-05T15:00:00Z", home: "BOU", away: "HUL", venue: "Vitality Stadium" },
-  { gw: 14, kickoff: "2026-12-05T15:00:00Z", home: "LEE", away: "IPS", venue: "Elland Road" },
-  { gw: 14, kickoff: "2026-12-05T15:00:00Z", home: "MUN", away: "COV", venue: "Old Trafford" },
+  { gw: 14, kickoff: "2026-12-05T16:35:00Z", home: "MUN", away: "COV", venue: "Old Trafford", live: true, hs: 2, as: 0, clock: "22'00" },
   { gw: 14, kickoff: "2026-12-05T17:30:00Z", home: "NFO", away: "BHA", venue: "The City Ground" },
   { gw: 14, kickoff: "2026-12-05T20:00:00Z", home: "BRE", away: "MCI", venue: "Gtech Community Stadium" },
   { gw: 14, kickoff: "2026-12-06T14:00:00Z", home: "EVE", away: "FUL", venue: "Hill Dickinson Stadium" },
@@ -385,8 +385,8 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
+  { id: "HgiOT3ncrbg", title: "車路士 vs 利物浦-文傑講波經Youtube Live--聲音直播球迷交流 05/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-05T14:42:37Z" },
   { id: "GF48HOvUWMY", title: "曼聯 vs 高雲地利城-文傑講波經Youtube Live--聲音直播球迷交流 05/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-05T06:05:09Z" },
-  { id: "HgiOT3ncrbg", title: "車路士 vs 利物浦-文傑講波經Youtube Live--聲音直播球迷交流 05/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-05T06:01:29Z" },
   { id: "wsO99NSBjQc", title: "轉會大神EP135-熱刺/馬體會/曼聯/巴塞/車路士/PSG. 冬季轉會窗預熱版￼-文傑講波經04/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-04T19:01:45Z" },
   { id: "MyLljGOdRnY", title: "（賽後評）紐卡素2:1曼聯/認清楚「曼亂」-文傑講波經04/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-04T15:50:09Z" },
   { id: "YOLwgFWtOFk", title: "(賽後評）賓福特1:1阿仙奴/問題似乎越來越嚴重？/1月增兵要小心-傑出阿仙奴03/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-03T14:38:31Z" },
@@ -404,9 +404,9 @@ var ASSISTS = [
   { n: "Florian Wirtz", t: "LIV", v: 5 },
   { n: "Jaidon Anthony", t: "BRE", v: 4 },
   { n: "Bradley Barcola", t: "LIV", v: 4 },
+  { n: "Bruno Fernandes", t: "MUN", v: 4 },
   { n: "Morgan Gibbs-White", t: "NFO", v: 4 },
   { n: "Pascal Groß", t: "BHA", v: 4 },
   { n: "Josko Gvardiol", t: "MCI", v: 4 },
   { n: "Johan Manzambi", t: "AVL", v: 4 },
-  { n: "John McGinn", t: "AVL", v: 4 },
 ];
