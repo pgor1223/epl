@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-06 07:03 (HKT) 產生。 */
-var LIVE = { updated: "2026-12-06 07:03", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-07 05:45 (HKT) 產生。 */
+var LIVE = { updated: "2026-12-07 05:45", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -138,11 +138,11 @@ var RESULTS = [
   { gw: 14, kickoff: "2026-12-05T16:35:00Z", home: "MUN", away: "COV", hs: 3, as: 1, venue: "Old Trafford", att: null, goals: [ { p: "Matheus Cunha", t: "MUN", min: "8" }, { p: "Matheus Cunha", t: "MUN", min: "10" }, { p: "Bruno Fernandes", t: "MUN", min: "30" }, { p: "Jack Rudoni", t: "COV", min: "53", pen: true } ] },
   { gw: 14, kickoff: "2026-12-05T17:30:00Z", home: "NFO", away: "BHA", hs: 0, as: 0, venue: "The City Ground", att: 30571, goals: [  ] },
   { gw: 14, kickoff: "2026-12-05T20:00:00Z", home: "BRE", away: "MCI", hs: 1, as: 1, venue: "Gtech Community Stadium", att: 17190, goals: [ { p: "Erling Haaland", t: "MCI", min: "45", pen: true }, { p: "Igor Thiago", t: "BRE", min: "88" } ] },
+  { gw: 14, kickoff: "2026-12-06T14:00:00Z", home: "EVE", away: "FUL", hs: 2, as: 2, venue: "Hill Dickinson Stadium", att: 51226, goals: [ { p: "Thierno Barry", t: "EVE", min: "19" }, { p: "Hugo Larsson", t: "FUL", min: "22" }, { p: "Kiernan Dewsbury-Hall", t: "EVE", min: "68" }, { p: "Kenny Tete", t: "FUL", min: "82" } ] },
+  { gw: 14, kickoff: "2026-12-06T14:00:00Z", home: "NEW", away: "SUN", hs: 0, as: 1, venue: "St. James' Park", att: 52667, goals: [ { p: "Trai Hume", t: "SUN", min: "45+5", pen: true } ] },
+  { gw: 14, kickoff: "2026-12-06T16:30:00Z", home: "TOT", away: "ARS", hs: 1, as: 1, venue: "Tottenham Hotspur Stadium", att: 61581, goals: [ { p: "Mohammed Kudus", t: "TOT", min: "37" }, { p: "Gabriel Magalhães", t: "ARS", min: "74" } ] },
 ];
 var FIXTURES = [
-  { gw: 14, kickoff: "2026-12-06T14:00:00Z", home: "EVE", away: "FUL", venue: "Hill Dickinson Stadium" },
-  { gw: 14, kickoff: "2026-12-06T14:00:00Z", home: "NEW", away: "SUN", venue: "St. James' Park", featured: true },
-  { gw: 14, kickoff: "2026-12-06T16:30:00Z", home: "TOT", away: "ARS", venue: "Tottenham Hotspur Stadium", featured: true },
   { gw: 15, kickoff: "2026-12-12T15:00:00Z", home: "FUL", away: "BRE", venue: "Craven Cottage" },
   { gw: 15, kickoff: "2026-12-12T15:00:00Z", home: "IPS", away: "NEW", venue: "Portman Road" },
   { gw: 15, kickoff: "2026-12-12T15:00:00Z", home: "LIV", away: "LEE", venue: "Anfield" },
@@ -385,6 +385,7 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
+  { id: "XMKZ2fTv0pE", title: "熱刺 vs 阿仙奴-傑出阿仙奴Youtube Live--聲音直播球迷交流 07/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-06T18:40:26Z" },
   { id: "GF48HOvUWMY", title: "曼聯 vs 高雲地利城-文傑講波經Youtube Live--聲音直播球迷交流 05/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-05T18:43:02Z" },
   { id: "HgiOT3ncrbg", title: "車路士 vs 利物浦-文傑講波經Youtube Live--聲音直播球迷交流 05/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-05T14:42:37Z" },
   { id: "wsO99NSBjQc", title: "轉會大神EP135-熱刺/馬體會/曼聯/巴塞/車路士/PSG. 冬季轉會窗預熱版￼-文傑講波經04/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-04T19:01:45Z" },
@@ -396,11 +397,10 @@ var VIDEOS = [
   { id: "UsU7CcAJrE4", title: "阿仙奴 vs 曼城-傑出阿仙奴Youtube Live--聲音直播球迷交流 30/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-29T19:07:03Z" },
   { id: "97yX4_YqD7w", title: "（始終都要）曼聯沉淪記EP09-打破下限、防守亂咁嚟/ 肥普一開始已沉淪因為脱節？/慘痛一役仍有亮點？-文傑講波經29/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-29T15:30:23Z" },
   { id: "StGBOtHfjiE", title: "迎戰曼城預測/￼漂亮地「和」/阿仙奴1:1多蒙特/￼仍要欣賞進攻變化及注意進攻問題/轉會消息￼-傑出阿仙奴28/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-28T18:30:06Z" },
-  { id: "VHXpll_3Btc", title: "梅斯亞拿身體有隱疾冇早講？ / 拜仁高層直情想減你工資/ 合約上道德事件-文傑講波經24/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-24T17:01:30Z" },
 ];
 var ASSISTS = [
+  { n: "Declan Rice", t: "ARS", v: 6 },
   { n: "Evanilson", t: "BOU", v: 5 },
-  { n: "Declan Rice", t: "ARS", v: 5 },
   { n: "Florian Wirtz", t: "LIV", v: 5 },
   { n: "Jaidon Anthony", t: "BRE", v: 4 },
   { n: "Bradley Barcola", t: "LIV", v: 4 },
