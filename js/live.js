@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-08 12:14 (HKT) 產生。 */
-var LIVE = { updated: "2026-12-08 12:14", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-09 00:31 (HKT) 產生。 */
+var LIVE = { updated: "2026-12-09 00:31", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -385,6 +385,7 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
+  { id: "w8qWEboT-dY", title: "曼城958頁完整裁決書解讀/ 誰人拎走那些錢/哥迪奧拿怎麼辦?/ 2027年罰梗-文傑講波經Youtube Live--聲音直播球迷交流 08/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-08T14:06:52Z" },
   { id: "cabqcn2MAMY", title: "(賽後評直播) 熱刺1:1 阿仙奴 / 曼城有球 員想走？/曼聯. 沙特-文傑講波經Youtube Live--聲音直播球迷交流 07/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-07T14:53:22Z" },
   { id: "XMKZ2fTv0pE", title: "熱刺 vs 阿仙奴-傑出阿仙奴Youtube Live--聲音直播球迷交流 07/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-06T18:40:26Z" },
   { id: "GF48HOvUWMY", title: "曼聯 vs 高雲地利城-文傑講波經Youtube Live--聲音直播球迷交流 05/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-05T18:43:02Z" },
@@ -396,7 +397,6 @@ var VIDEOS = [
   { id: "aXNKMOejTUw", title: "《世界球壇超短波》EP19-￼1.4米世界盃/英超和意甲傳播收益比拼/ 班霸都要降班-文傑講波經01/12/26 #廣東話 #足球評論 #袁文傑 #侏儒#世界盃 #英超 #意甲 ￼", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-01T14:36:33Z" },
   { id: "B3EgNWKD2Fc", title: "(賽後評直播) 阿仙奴2:2曼城-傑出阿仙奴Youtube Live--聲音直播球迷交流 30/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-30T16:41:40Z" },
   { id: "UsU7CcAJrE4", title: "阿仙奴 vs 曼城-傑出阿仙奴Youtube Live--聲音直播球迷交流 30/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-29T19:07:03Z" },
-  { id: "97yX4_YqD7w", title: "（始終都要）曼聯沉淪記EP09-打破下限、防守亂咁嚟/ 肥普一開始已沉淪因為脱節？/慘痛一役仍有亮點？-文傑講波經29/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-29T15:30:23Z" },
 ];
 var ASSISTS = [
   { n: "Declan Rice", t: "ARS", v: 6 },
