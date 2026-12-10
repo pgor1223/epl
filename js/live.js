@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-10 00:23 (HKT) 產生。 */
-var LIVE = { updated: "2026-12-10 00:23", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-10 14:45 (HKT) 產生。 */
+var LIVE = { updated: "2026-12-10 14:45", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -385,6 +385,7 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
+  { id: "twWvXCm5bF0", title: "（賽後評）阿仙奴2:4皇家馬德里/五連和後等待的是一場完敗/麥巴比粗暴對待干沙/前8出線有危機？-傑出阿仙奴。10/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-10T04:58:11Z" },
   { id: "FGrHiqwf5eA", title: "要驘就要出Skelly? / 再有質疑Arteta並非頂級教練？/ Gyokeres 手球￼無疑問了-傑出阿仙奴09/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-09T15:44:57Z" },
   { id: "w8qWEboT-dY", title: "曼城958頁完整裁決書解讀/ 誰人拎走那些錢/哥迪奧拿怎麼辦?/ 2027年罰梗-文傑講波經Youtube Live--聲音直播球迷交流 08/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-08T16:57:44Z" },
   { id: "cabqcn2MAMY", title: "(賽後評直播) 熱刺1:1 阿仙奴 / 曼城有球 員想走？/曼聯. 沙特-文傑講波經Youtube Live--聲音直播球迷交流 07/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-07T14:53:22Z" },
@@ -396,7 +397,6 @@ var VIDEOS = [
   { id: "YOLwgFWtOFk", title: "(賽後評）賓福特1:1阿仙奴/問題似乎越來越嚴重？/1月增兵要小心-傑出阿仙奴03/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-03T14:38:31Z" },
   { id: "NMhpEVIxUJ8", title: "果然…Wilcox韋確斯bye bye/ 新總監？曾和普捷天奴合作-文傑講波經02/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-01T17:04:31Z" },
   { id: "aXNKMOejTUw", title: "《世界球壇超短波》EP19-￼1.4米世界盃/英超和意甲傳播收益比拼/ 班霸都要降班-文傑講波經01/12/26 #廣東話 #足球評論 #袁文傑 #侏儒#世界盃 #英超 #意甲 ￼", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-01T14:36:33Z" },
-  { id: "B3EgNWKD2Fc", title: "(賽後評直播) 阿仙奴2:2曼城-傑出阿仙奴Youtube Live--聲音直播球迷交流 30/11/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-11-30T16:41:40Z" },
 ];
 var ASSISTS = [
   { n: "Declan Rice", t: "ARS", v: 6 },
