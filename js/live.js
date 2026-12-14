@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-13 21:09 (HKT) 產生。 */
-var LIVE = { updated: "2026-12-13 21:09", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-14 12:57 (HKT) 產生。 */
+var LIVE = { updated: "2026-12-14 12:57", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -145,13 +145,13 @@ var RESULTS = [
   { gw: 15, kickoff: "2026-12-12T15:00:00Z", home: "IPS", away: "NEW", hs: 0, as: 3, venue: "Portman Road", att: null, goals: [ { p: "Matias Fernandez-Pardo", t: "NEW", min: "1" }, { p: "Matias Fernandez-Pardo", t: "NEW", min: "7" }, { p: "Dara O'Shea", t: "IPS", min: "9", og: true } ] },
   { gw: 15, kickoff: "2026-12-12T15:00:00Z", home: "LIV", away: "LEE", hs: 0, as: 0, venue: "Anfield", att: 60414, goals: [  ] },
   { gw: 15, kickoff: "2026-12-12T17:30:00Z", home: "MCI", away: "CHE", hs: 3, as: 3, venue: "Etihad Stadium", att: 60356, goals: [ { p: "Levi Colwill", t: "CHE", min: "20" }, { p: "Erling Haaland", t: "MCI", min: "52" }, { p: "Iliman Ndiaye", t: "MCI", min: "62" }, { p: "Morgan Rogers", t: "CHE", min: "74" }, { p: "Cole Palmer", t: "CHE", min: "78" }, { p: "Levi Colwill", t: "CHE", min: "84", og: true } ] },
+  { gw: 15, kickoff: "2026-12-13T14:00:00Z", home: "ARS", away: "BOU", hs: 4, as: 1, venue: "Emirates Stadium", att: 60170, goals: [ { p: "Kai Havertz", t: "ARS", min: "9", pen: true }, { p: "James Hill", t: "BOU", min: "32" }, { p: "Martin Ødegaard", t: "ARS", min: "52", pen: true }, { p: "Bruno Guimarães", t: "ARS", min: "56" }, { p: "Martin Ødegaard", t: "ARS", min: "75" } ] },
+  { gw: 15, kickoff: "2026-12-13T14:00:00Z", home: "BHA", away: "EVE", hs: 2, as: 1, venue: "American Express Stadium", att: 30943, goals: [ { p: "Pascal Groß", t: "BHA", min: "21" }, { p: "Charalampos Kostoulas", t: "BHA", min: "61" }, { p: "Tyler Dibling", t: "EVE", min: "72" } ] },
+  { gw: 15, kickoff: "2026-12-13T14:00:00Z", home: "SUN", away: "NFO", hs: 2, as: 2, venue: "Stadium of Light", att: 44858, goals: [ { p: "Wilson Isidor", t: "SUN", min: "4" }, { p: "Dan Ndoye", t: "NFO", min: "45+2" }, { p: "Liam Delap", t: "NFO", min: "52" }, { p: "Luke O'Nien", t: "SUN", min: "61" } ] },
+  { gw: 15, kickoff: "2026-12-13T16:30:00Z", home: "COV", away: "AVL", hs: 0, as: 6, venue: "Coventry Building Society Arena", att: 31572, goals: [ { p: "Nicolas Jackson", t: "AVL", min: "13" }, { p: "Johan Manzambi", t: "AVL", min: "18" }, { p: "Nicolas Jackson", t: "AVL", min: "49" }, { p: "Alysson", t: "AVL", min: "78" }, { p: "Alysson", t: "AVL", min: "80" }, { p: "Nicolas Jackson", t: "AVL", min: "89" } ] },
+  { gw: 15, kickoff: "2026-12-13T19:00:00Z", home: "CRY", away: "MUN", hs: 2, as: 1, venue: "Selhurst Park", att: null, goals: [ { p: "Jean-Philippe Mateta", t: "CRY", min: "35" }, { p: "Jean-Philippe Mateta", t: "CRY", min: "59" }, { p: "Bryan Mbeumo", t: "MUN", min: "81" } ] },
 ];
 var FIXTURES = [
-  { gw: 15, kickoff: "2026-12-13T14:00:00Z", home: "ARS", away: "BOU", venue: "Emirates Stadium" },
-  { gw: 15, kickoff: "2026-12-13T14:00:00Z", home: "BHA", away: "EVE", venue: "American Express Stadium" },
-  { gw: 15, kickoff: "2026-12-13T14:00:00Z", home: "SUN", away: "NFO", venue: "Stadium of Light" },
-  { gw: 15, kickoff: "2026-12-13T16:30:00Z", home: "COV", away: "AVL", venue: "Coventry Building Society Arena" },
-  { gw: 15, kickoff: "2026-12-13T19:00:00Z", home: "CRY", away: "MUN", venue: "Selhurst Park" },
   { gw: 15, kickoff: "2026-12-14T20:00:00Z", home: "HUL", away: "TOT", venue: "The MKM Stadium" },
   { gw: 16, kickoff: "2026-12-19T12:30:00Z", home: "BRE", away: "NEW", venue: "Gtech Community Stadium" },
   { gw: 16, kickoff: "2026-12-19T15:00:00Z", home: "BOU", away: "COV", venue: "Vitality Stadium" },
@@ -385,7 +385,7 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
-  { id: "kklV84StsT8", title: "阿仙奴 vs 般尼茅夫-傑出阿仙奴Youtube Live--聲音直播球迷交流 13/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-13T08:28:39Z" },
+  { id: "kklV84StsT8", title: "阿仙奴 vs 般尼茅夫-傑出阿仙奴Youtube Live--聲音直播球迷交流 13/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-13T16:26:40Z" },
   { id: "Lb3NKBRmy0s", title: "(歐戰風雲)阿仙奴可以向巴塞.曼聯借鏡/ 巴塞隆拿2:1曼城/ 曼聯1:1 萊比錫-文傑講波經Youtube Live--聲音直播球迷交流 11/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-11T16:40:00Z" },
   { id: "twWvXCm5bF0", title: "（賽後評）阿仙奴2:4皇家馬德里/五連和後等待的是一場完敗/麥巴比粗暴對待干沙/前8出線有危機？-傑出阿仙奴。10/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-10T04:58:11Z" },
   { id: "FGrHiqwf5eA", title: "要驘就要出Skelly? / 再有質疑Arteta並非頂級教練？/ Gyokeres 手球￼無疑問了-傑出阿仙奴09/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-09T15:44:57Z" },
@@ -402,11 +402,11 @@ var ASSISTS = [
   { n: "Declan Rice", t: "ARS", v: 6 },
   { n: "Evanilson", t: "BOU", v: 5 },
   { n: "Pedro Neto", t: "CHE", v: 5 },
+  { n: "Johan Manzambi", t: "AVL", v: 5 },
+  { n: "John McGinn", t: "AVL", v: 5 },
   { n: "Florian Wirtz", t: "LIV", v: 5 },
   { n: "Jaidon Anthony", t: "BRE", v: 4 },
   { n: "Bradley Barcola", t: "LIV", v: 4 },
   { n: "Bruno Fernandes", t: "MUN", v: 4 },
   { n: "Morgan Gibbs-White", t: "NFO", v: 4 },
-  { n: "Pascal Groß", t: "BHA", v: 4 },
-  { n: "Josko Gvardiol", t: "MCI", v: 4 },
 ];
