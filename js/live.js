@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-17 02:50 (HKT) 產生。 */
-var LIVE = { updated: "2026-12-17 02:50", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-19 05:50 (HKT) 產生。 */
+var LIVE = { updated: "2026-12-19 05:50", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -385,6 +385,8 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
+  { id: "w4T7-ZMlXcw", title: "夏域斯賣唔賣？/ Nusa買唔買？-文傑講波經19/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-18T21:43:23Z" },
+  { id: "ZvhSdCdyXR0", title: "《沉降兄弟》EP01-曼聯將會損失幾多？曼城日子又仲有幾多？文傑講波經18/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-18T20:16:50Z" },
   { id: "wnL7sAa4YMg", title: "冇人肯加盟曼聯？點樣增強實力？點樣護級？-文傑講波經16/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-15T19:50:36Z" },
   { id: "WZJFQArsw3g", title: "點計都「降」-曼城-文傑講波經15/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-15T17:17:10Z" },
   { id: "SUK-3faROr0", title: "(賽後評)阿仙奴.曼城.曼聯.車路士 /哥迪奧拿帶給英超的好與不好-文傑講波經Youtube Live--聲音直播球迷交流 14/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-14T17:07:40Z" },
@@ -395,8 +397,6 @@ var VIDEOS = [
   { id: "w8qWEboT-dY", title: "曼城958頁完整裁決書解讀/ 誰人拎走那些錢/哥迪奧拿怎麼辦?/ 2027年罰梗-文傑講波經Youtube Live--聲音直播球迷交流 08/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-08T16:57:44Z" },
   { id: "cabqcn2MAMY", title: "(賽後評直播) 熱刺1:1 阿仙奴 / 曼城有球 員想走？/曼聯. 沙特-文傑講波經Youtube Live--聲音直播球迷交流 07/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-07T14:53:22Z" },
   { id: "XMKZ2fTv0pE", title: "熱刺 vs 阿仙奴-傑出阿仙奴Youtube Live--聲音直播球迷交流 07/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-06T18:40:26Z" },
-  { id: "GF48HOvUWMY", title: "曼聯 vs 高雲地利城-文傑講波經Youtube Live--聲音直播球迷交流 05/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-05T18:43:02Z" },
-  { id: "HgiOT3ncrbg", title: "車路士 vs 利物浦-文傑講波經Youtube Live--聲音直播球迷交流 05/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-05T14:42:37Z" },
 ];
 var ASSISTS = [
   { n: "Declan Rice", t: "ARS", v: 6 },
