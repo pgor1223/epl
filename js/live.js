@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-20 02:14 (HKT) 產生。 */
-var LIVE = { updated: "2026-12-20 02:14", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-20 05:59 (HKT) 產生。 */
+var LIVE = { updated: "2026-12-20 05:59", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -155,9 +155,9 @@ var RESULTS = [
   { gw: 16, kickoff: "2026-12-19T15:00:00Z", home: "BOU", away: "COV", hs: 1, as: 1, venue: "Vitality Stadium", att: 12124, goals: [ { p: "António Silva", t: "BOU", min: "45+1" }, { p: "Tatsuhiro Sakamoto", t: "COV", min: "89" } ] },
   { gw: 16, kickoff: "2026-12-19T15:00:00Z", home: "LEE", away: "FUL", hs: 3, as: 0, venue: "Elland Road", att: 36151, goals: [ { p: "Dominic Calvert-Lewin", t: "LEE", min: "78" }, { p: "Daniel James", t: "LEE", min: "86" }, { p: "Dominic Calvert-Lewin", t: "LEE", min: "90+2" } ] },
   { gw: 16, kickoff: "2026-12-19T15:00:00Z", home: "MCI", away: "HUL", hs: 2, as: 1, venue: "Etihad Stadium", att: null, goals: [ { p: "Erling Haaland", t: "MCI", min: "42" }, { p: "Erling Haaland", t: "MCI", min: "76" }, { p: "Ilyas Ansah", t: "HUL", min: "86" } ] },
+  { gw: 16, kickoff: "2026-12-19T17:30:00Z", home: "LIV", away: "TOT", hs: 2, as: 1, venue: "Anfield", att: null, goals: [ { p: "Cody Gakpo", t: "LIV", min: "37" }, { p: "James Maddison", t: "TOT", min: "55" }, { p: "Cody Gakpo", t: "LIV", min: "83" } ] },
 ];
 var FIXTURES = [
-  { gw: 16, kickoff: "2026-12-19T17:30:00Z", home: "LIV", away: "TOT", venue: "Anfield", featured: true, live: true, hs: 0, as: 0, clock: "37'00" },
   { gw: 16, kickoff: "2026-12-20T14:00:00Z", home: "BHA", away: "IPS", venue: "American Express Stadium" },
   { gw: 16, kickoff: "2026-12-20T14:00:00Z", home: "NFO", away: "EVE", venue: "The City Ground" },
   { gw: 16, kickoff: "2026-12-20T14:00:00Z", home: "SUN", away: "CRY", venue: "Stadium of Light" },
@@ -401,12 +401,12 @@ var VIDEOS = [
 var ASSISTS = [
   { n: "Declan Rice", t: "ARS", v: 6 },
   { n: "Florian Wirtz", t: "LIV", v: 6 },
+  { n: "Bradley Barcola", t: "LIV", v: 5 },
   { n: "Evanilson", t: "BOU", v: 5 },
   { n: "Josko Gvardiol", t: "MCI", v: 5 },
   { n: "Pedro Neto", t: "CHE", v: 5 },
   { n: "Johan Manzambi", t: "AVL", v: 5 },
   { n: "John McGinn", t: "AVL", v: 5 },
   { n: "Jaidon Anthony", t: "BRE", v: 4 },
-  { n: "Bradley Barcola", t: "LIV", v: 4 },
   { n: "Bruno Fernandes", t: "MUN", v: 4 },
 ];
