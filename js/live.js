@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-21 01:10 (HKT) 產生。 */
-var LIVE = { updated: "2026-12-21 01:10", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-21 05:26 (HKT) 產生。 */
+var LIVE = { updated: "2026-12-21 05:26", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -159,9 +159,9 @@ var RESULTS = [
   { gw: 16, kickoff: "2026-12-20T14:00:00Z", home: "BHA", away: "IPS", hs: 4, as: 0, venue: "American Express Stadium", att: 31660, goals: [ { p: "Diego Gómez", t: "BHA", min: "36" }, { p: "Diego Gómez", t: "BHA", min: "59" }, { p: "Pascal Groß", t: "BHA", min: "68" }, { p: "Yankuba Minteh", t: "BHA", min: "82" } ] },
   { gw: 16, kickoff: "2026-12-20T14:00:00Z", home: "NFO", away: "EVE", hs: 2, as: 1, venue: "The City Ground", att: 30800, goals: [ { p: "Dan Ndoye", t: "NFO", min: "42" }, { p: "Liam Delap", t: "NFO", min: "60" }, { p: "Harrison Armstrong", t: "EVE", min: "75" } ] },
   { gw: 16, kickoff: "2026-12-20T14:00:00Z", home: "SUN", away: "CRY", hs: 2, as: 2, venue: "Stadium of Light", att: 43559, goals: [ { p: "Darío Osorio", t: "CRY", min: "18" }, { p: "Darío Osorio", t: "CRY", min: "45+3" }, { p: "Nordi Mukiele", t: "SUN", min: "54" }, { p: "Kevin Danso", t: "SUN", min: "90+5" } ] },
+  { gw: 16, kickoff: "2026-12-20T16:30:00Z", home: "ARS", away: "MUN", hs: 3, as: 2, venue: "Emirates Stadium", att: 60259, goals: [ { p: "Christos Tzolis", t: "ARS", min: "7" }, { p: "Piero Hincapié", t: "ARS", min: "32" }, { p: "Bruno Fernandes", t: "MUN", min: "45+4", pen: true }, { p: "Kai Havertz", t: "ARS", min: "49" }, { p: "Bruno Fernandes", t: "MUN", min: "52" } ] },
 ];
 var FIXTURES = [
-  { gw: 16, kickoff: "2026-12-20T16:30:00Z", home: "ARS", away: "MUN", venue: "Emirates Stadium", featured: true, live: true, hs: 2, as: 0, clock: "40'00" },
   { gw: 16, kickoff: "2026-12-21T20:00:00Z", home: "CHE", away: "AVL", venue: "Stamford Bridge" },
   { gw: 17, kickoff: "2026-12-26T12:30:00Z", home: "AVL", away: "LEE", venue: "Villa Park" },
   { gw: 17, kickoff: "2026-12-26T15:00:00Z", home: "EVE", away: "SUN", venue: "Hill Dickinson Stadium" },
@@ -385,8 +385,7 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
-  { id: "O5436GPyc88", title: "阿仙奴 vs 曼聯 live", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-20T16:23:38Z" },
-  { id: "AWp39YKdCzE", title: "阿仙奴 vs 曼聯-傑出阿仙奴Youtube Live--聲音直播球迷交流 21/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-20T16:03:06Z" },
+  { id: "btzwyapQ-so", title: "阿仙奴 vs 曼聯 live", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-20T19:17:13Z" },
   { id: "w4T7-ZMlXcw", title: "夏域斯賣唔賣？/ Nusa買唔買？-傑出阿仙奴19/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-18T21:43:23Z" },
   { id: "ZvhSdCdyXR0", title: "《沉降兄弟》EP01-曼聯將會損失幾多？曼城日子又仲有幾多？文傑講波經18/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-18T20:16:50Z" },
   { id: "wnL7sAa4YMg", title: "冇人肯加盟曼聯？點樣增強實力？點樣護級？-文傑講波經16/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-15T19:50:36Z" },
@@ -396,7 +395,8 @@ var VIDEOS = [
   { id: "Lb3NKBRmy0s", title: "(歐戰風雲)阿仙奴可以向巴塞.曼聯借鏡/ 巴塞隆拿2:1曼城/ 曼聯1:1 萊比錫-文傑講波經Youtube Live--聲音直播球迷交流 11/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-11T16:40:00Z" },
   { id: "twWvXCm5bF0", title: "（賽後評）阿仙奴2:4皇家馬德里/五連和後等待的是一場完敗/麥巴比粗暴對待干沙/前8出線有危機？-傑出阿仙奴。10/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-10T04:58:11Z" },
   { id: "FGrHiqwf5eA", title: "要驘就要出Skelly? / 再有質疑Arteta並非頂級教練？/ Gyokeres 手球￼無疑問了-傑出阿仙奴09/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-09T15:44:57Z" },
-  { id: "btzwyapQ-so", title: "阿仙奴 vs 曼聯 live", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-09-10T15:43:11Z" },
+  { id: "w8qWEboT-dY", title: "曼城958頁完整裁決書解讀/ 誰人拎走那些錢/哥迪奧拿怎麼辦?/ 2027年罰梗-文傑講波經Youtube Live--聲音直播球迷交流 08/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-08T16:57:44Z" },
+  { id: "cabqcn2MAMY", title: "(賽後評直播) 熱刺1:1 阿仙奴 / 曼城有球 員想走？/曼聯. 沙特-文傑講波經Youtube Live--聲音直播球迷交流 07/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-07T14:53:22Z" },
 ];
 var ASSISTS = [
   { n: "Declan Rice", t: "ARS", v: 6 },
@@ -408,5 +408,5 @@ var ASSISTS = [
   { n: "Pedro Neto", t: "CHE", v: 5 },
   { n: "Johan Manzambi", t: "AVL", v: 5 },
   { n: "John McGinn", t: "AVL", v: 5 },
-  { n: "Jaidon Anthony", t: "BRE", v: 4 },
+  { n: "Ben White", t: "ARS", v: 5 },
 ];
