@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-21 05:26 (HKT) 產生。 */
-var LIVE = { updated: "2026-12-21 05:26", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-22 09:17 (HKT) 產生。 */
+var LIVE = { updated: "2026-12-22 09:17", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -160,9 +160,9 @@ var RESULTS = [
   { gw: 16, kickoff: "2026-12-20T14:00:00Z", home: "NFO", away: "EVE", hs: 2, as: 1, venue: "The City Ground", att: 30800, goals: [ { p: "Dan Ndoye", t: "NFO", min: "42" }, { p: "Liam Delap", t: "NFO", min: "60" }, { p: "Harrison Armstrong", t: "EVE", min: "75" } ] },
   { gw: 16, kickoff: "2026-12-20T14:00:00Z", home: "SUN", away: "CRY", hs: 2, as: 2, venue: "Stadium of Light", att: 43559, goals: [ { p: "Darío Osorio", t: "CRY", min: "18" }, { p: "Darío Osorio", t: "CRY", min: "45+3" }, { p: "Nordi Mukiele", t: "SUN", min: "54" }, { p: "Kevin Danso", t: "SUN", min: "90+5" } ] },
   { gw: 16, kickoff: "2026-12-20T16:30:00Z", home: "ARS", away: "MUN", hs: 3, as: 2, venue: "Emirates Stadium", att: 60259, goals: [ { p: "Christos Tzolis", t: "ARS", min: "7" }, { p: "Piero Hincapié", t: "ARS", min: "32" }, { p: "Bruno Fernandes", t: "MUN", min: "45+4", pen: true }, { p: "Kai Havertz", t: "ARS", min: "49" }, { p: "Bruno Fernandes", t: "MUN", min: "52" } ] },
+  { gw: 16, kickoff: "2026-12-21T20:00:00Z", home: "CHE", away: "AVL", hs: 0, as: 2, venue: "Stamford Bridge", att: 39699, goals: [ { p: "Alysson", t: "AVL", min: "9" }, { p: "Alysson", t: "AVL", min: "37" } ] },
 ];
 var FIXTURES = [
-  { gw: 16, kickoff: "2026-12-21T20:00:00Z", home: "CHE", away: "AVL", venue: "Stamford Bridge" },
   { gw: 17, kickoff: "2026-12-26T12:30:00Z", home: "AVL", away: "LEE", venue: "Villa Park" },
   { gw: 17, kickoff: "2026-12-26T15:00:00Z", home: "EVE", away: "SUN", venue: "Hill Dickinson Stadium" },
   { gw: 17, kickoff: "2026-12-26T15:00:00Z", home: "FUL", away: "BHA", venue: "Craven Cottage" },
@@ -399,6 +399,7 @@ var VIDEOS = [
   { id: "cabqcn2MAMY", title: "(賽後評直播) 熱刺1:1 阿仙奴 / 曼城有球 員想走？/曼聯. 沙特-文傑講波經Youtube Live--聲音直播球迷交流 07/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-07T14:53:22Z" },
 ];
 var ASSISTS = [
+  { n: "Johan Manzambi", t: "AVL", v: 7 },
   { n: "Declan Rice", t: "ARS", v: 6 },
   { n: "Florian Wirtz", t: "LIV", v: 6 },
   { n: "Bradley Barcola", t: "LIV", v: 5 },
@@ -406,7 +407,6 @@ var ASSISTS = [
   { n: "Evanilson", t: "BOU", v: 5 },
   { n: "Josko Gvardiol", t: "MCI", v: 5 },
   { n: "Pedro Neto", t: "CHE", v: 5 },
-  { n: "Johan Manzambi", t: "AVL", v: 5 },
   { n: "John McGinn", t: "AVL", v: 5 },
   { n: "Ben White", t: "ARS", v: 5 },
 ];
