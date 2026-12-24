@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-23 00:37 (HKT) 產生。 */
-var LIVE = { updated: "2026-12-23 00:37", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-25 06:44 (HKT) 產生。 */
+var LIVE = { updated: "2026-12-25 06:44", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -385,6 +385,7 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
+  { id: "W6fz_0kTh98", title: "再度維尼素斯 / 阿歷斯. 史葛加盟肯定要取替其中一人-傑出阿仙奴-25/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-24T21:20:05Z" },
   { id: "btzwyapQ-so", title: "阿仙奴 vs 曼聯 live", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-20T19:17:13Z" },
   { id: "w4T7-ZMlXcw", title: "夏域斯賣唔賣？/ Nusa買唔買？-傑出阿仙奴19/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-18T21:43:23Z" },
   { id: "ZvhSdCdyXR0", title: "《沉降兄弟》EP01-曼聯將會損失幾多？曼城日子又仲有幾多？文傑講波經18/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-18T20:16:50Z" },
@@ -396,7 +397,6 @@ var VIDEOS = [
   { id: "twWvXCm5bF0", title: "（賽後評）阿仙奴2:4皇家馬德里/五連和後等待的是一場完敗/麥巴比粗暴對待干沙/前8出線有危機？-傑出阿仙奴。10/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-10T04:58:11Z" },
   { id: "FGrHiqwf5eA", title: "要驘就要出Skelly? / 再有質疑Arteta並非頂級教練？/ Gyokeres 手球￼無疑問了-傑出阿仙奴09/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-09T15:44:57Z" },
   { id: "w8qWEboT-dY", title: "曼城958頁完整裁決書解讀/ 誰人拎走那些錢/哥迪奧拿怎麼辦?/ 2027年罰梗-文傑講波經Youtube Live--聲音直播球迷交流 08/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-08T16:57:44Z" },
-  { id: "cabqcn2MAMY", title: "(賽後評直播) 熱刺1:1 阿仙奴 / 曼城有球 員想走？/曼聯. 沙特-文傑講波經Youtube Live--聲音直播球迷交流 07/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-07T14:53:22Z" },
 ];
 var ASSISTS = [
   { n: "Johan Manzambi", t: "AVL", v: 7 },
