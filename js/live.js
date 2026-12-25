@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-25 06:44 (HKT) 產生。 */
-var LIVE = { updated: "2026-12-25 06:44", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-26 06:43 (HKT) 產生。 */
+var LIVE = { updated: "2026-12-26 06:43", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -385,6 +385,8 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
+  { id: "nmoBse_yY0A", title: "直播測試 2", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-25T20:27:54Z" },
+  { id: "rH-O5OunuGs", title: "直播測試", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-25T19:34:34Z" },
   { id: "W6fz_0kTh98", title: "再度維尼素斯 / 阿歷斯. 史葛加盟肯定要取替其中一人-傑出阿仙奴-25/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-24T21:20:05Z" },
   { id: "btzwyapQ-so", title: "阿仙奴 vs 曼聯 live", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-20T19:17:13Z" },
   { id: "w4T7-ZMlXcw", title: "夏域斯賣唔賣？/ Nusa買唔買？-傑出阿仙奴19/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-18T21:43:23Z" },
@@ -395,8 +397,6 @@ var VIDEOS = [
   { id: "kklV84StsT8", title: "阿仙奴 vs 般尼茅夫-傑出阿仙奴Youtube Live--聲音直播球迷交流 13/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-13T16:26:40Z" },
   { id: "Lb3NKBRmy0s", title: "(歐戰風雲)阿仙奴可以向巴塞.曼聯借鏡/ 巴塞隆拿2:1曼城/ 曼聯1:1 萊比錫-文傑講波經Youtube Live--聲音直播球迷交流 11/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-11T16:40:00Z" },
   { id: "twWvXCm5bF0", title: "（賽後評）阿仙奴2:4皇家馬德里/五連和後等待的是一場完敗/麥巴比粗暴對待干沙/前8出線有危機？-傑出阿仙奴。10/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-10T04:58:11Z" },
-  { id: "FGrHiqwf5eA", title: "要驘就要出Skelly? / 再有質疑Arteta並非頂級教練？/ Gyokeres 手球￼無疑問了-傑出阿仙奴09/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-09T15:44:57Z" },
-  { id: "w8qWEboT-dY", title: "曼城958頁完整裁決書解讀/ 誰人拎走那些錢/哥迪奧拿怎麼辦?/ 2027年罰梗-文傑講波經Youtube Live--聲音直播球迷交流 08/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-08T16:57:44Z" },
 ];
 var ASSISTS = [
   { n: "Johan Manzambi", t: "AVL", v: 7 },
