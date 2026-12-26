@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-26 06:43 (HKT) 產生。 */
-var LIVE = { updated: "2026-12-26 06:43", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-27 00:13 (HKT) 產生。 */
+var LIVE = { updated: "2026-12-27 00:13", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -161,13 +161,13 @@ var RESULTS = [
   { gw: 16, kickoff: "2026-12-20T14:00:00Z", home: "SUN", away: "CRY", hs: 2, as: 2, venue: "Stadium of Light", att: 43559, goals: [ { p: "Darío Osorio", t: "CRY", min: "18" }, { p: "Darío Osorio", t: "CRY", min: "45+3" }, { p: "Nordi Mukiele", t: "SUN", min: "54" }, { p: "Kevin Danso", t: "SUN", min: "90+5" } ] },
   { gw: 16, kickoff: "2026-12-20T16:30:00Z", home: "ARS", away: "MUN", hs: 3, as: 2, venue: "Emirates Stadium", att: 60259, goals: [ { p: "Christos Tzolis", t: "ARS", min: "7" }, { p: "Piero Hincapié", t: "ARS", min: "32" }, { p: "Bruno Fernandes", t: "MUN", min: "45+4", pen: true }, { p: "Kai Havertz", t: "ARS", min: "49" }, { p: "Bruno Fernandes", t: "MUN", min: "52" } ] },
   { gw: 16, kickoff: "2026-12-21T20:00:00Z", home: "CHE", away: "AVL", hs: 0, as: 2, venue: "Stamford Bridge", att: 39699, goals: [ { p: "Alysson", t: "AVL", min: "9" }, { p: "Alysson", t: "AVL", min: "37" } ] },
+  { gw: 17, kickoff: "2026-12-26T12:30:00Z", home: "AVL", away: "LEE", hs: 2, as: 0, venue: "Villa Park", att: 36701, goals: [ { p: "Nicolas Jackson", t: "AVL", min: "16" }, { p: "Ilia Gruev", t: "LEE", min: "28", og: true } ] },
 ];
 var FIXTURES = [
-  { gw: 17, kickoff: "2026-12-26T12:30:00Z", home: "AVL", away: "LEE", venue: "Villa Park" },
-  { gw: 17, kickoff: "2026-12-26T15:00:00Z", home: "EVE", away: "SUN", venue: "Hill Dickinson Stadium" },
-  { gw: 17, kickoff: "2026-12-26T15:00:00Z", home: "FUL", away: "BHA", venue: "Craven Cottage" },
-  { gw: 17, kickoff: "2026-12-26T15:00:00Z", home: "IPS", away: "BRE", venue: "Portman Road" },
-  { gw: 17, kickoff: "2026-12-26T15:00:00Z", home: "TOT", away: "BOU", venue: "Tottenham Hotspur Stadium" },
+  { gw: 17, kickoff: "2026-12-26T15:00:00Z", home: "EVE", away: "SUN", venue: "Hill Dickinson Stadium", live: true, hs: 0, as: 1, clock: "45'00" },
+  { gw: 17, kickoff: "2026-12-26T15:00:00Z", home: "FUL", away: "BHA", venue: "Craven Cottage", live: true, hs: 0, as: 1, clock: "46'00" },
+  { gw: 17, kickoff: "2026-12-26T15:00:00Z", home: "IPS", away: "BRE", venue: "Portman Road", live: true, hs: 0, as: 0, clock: "45'00" },
+  { gw: 17, kickoff: "2026-12-26T15:00:00Z", home: "TOT", away: "BOU", venue: "Tottenham Hotspur Stadium", live: true, hs: 1, as: 0, clock: "45'00" },
   { gw: 17, kickoff: "2026-12-26T17:30:00Z", home: "HUL", away: "LIV", venue: "The MKM Stadium" },
   { gw: 17, kickoff: "2026-12-26T20:00:00Z", home: "NEW", away: "MCI", venue: "St. James' Park" },
   { gw: 17, kickoff: "2026-12-27T14:00:00Z", home: "COV", away: "CHE", venue: "Coventry Building Society Arena" },
@@ -399,11 +399,11 @@ var VIDEOS = [
   { id: "twWvXCm5bF0", title: "（賽後評）阿仙奴2:4皇家馬德里/五連和後等待的是一場完敗/麥巴比粗暴對待干沙/前8出線有危機？-傑出阿仙奴。10/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-10T04:58:11Z" },
 ];
 var ASSISTS = [
-  { n: "Johan Manzambi", t: "AVL", v: 7 },
+  { n: "Johan Manzambi", t: "AVL", v: 8 },
+  { n: "Maxim De Cuyper", t: "BHA", v: 6 },
   { n: "Declan Rice", t: "ARS", v: 6 },
   { n: "Florian Wirtz", t: "LIV", v: 6 },
   { n: "Bradley Barcola", t: "LIV", v: 5 },
-  { n: "Maxim De Cuyper", t: "BHA", v: 5 },
   { n: "Evanilson", t: "BOU", v: 5 },
   { n: "Josko Gvardiol", t: "MCI", v: 5 },
   { n: "Pedro Neto", t: "CHE", v: 5 },
