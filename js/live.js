@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-27 08:33 (HKT) 產生。 */
-var LIVE = { updated: "2026-12-27 08:33", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-27 22:24 (HKT) 產生。 */
+var LIVE = { updated: "2026-12-27 22:24", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -170,7 +170,7 @@ var RESULTS = [
   { gw: 17, kickoff: "2026-12-26T20:00:00Z", home: "NEW", away: "MCI", hs: 1, as: 2, venue: "St. James' Park", att: 52473, goals: [ { p: "Erling Haaland", t: "MCI", min: "17" }, { p: "Jacob Murphy", t: "NEW", min: "41" }, { p: "Jérémy Doku", t: "MCI", min: "44" } ] },
 ];
 var FIXTURES = [
-  { gw: 17, kickoff: "2026-12-27T14:00:00Z", home: "COV", away: "CHE", venue: "Coventry Building Society Arena" },
+  { gw: 17, kickoff: "2026-12-27T14:00:00Z", home: "COV", away: "CHE", venue: "Coventry Building Society Arena", live: true, hs: 0, as: 1, clock: "20'00" },
   { gw: 17, kickoff: "2026-12-27T16:30:00Z", home: "MUN", away: "NFO", venue: "Old Trafford" },
   { gw: 17, kickoff: "2026-12-27T19:00:00Z", home: "CRY", away: "ARS", venue: "Selhurst Park" },
   { gw: 18, kickoff: "2026-12-29T19:30:00Z", home: "HUL", away: "LEE", venue: "The MKM Stadium" },
