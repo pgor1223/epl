@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-28 03:36 (HKT) 產生。 */
-var LIVE = { updated: "2026-12-28 03:36", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-28 07:41 (HKT) 產生。 */
+var LIVE = { updated: "2026-12-28 07:41", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -170,9 +170,9 @@ var RESULTS = [
   { gw: 17, kickoff: "2026-12-26T20:00:00Z", home: "NEW", away: "MCI", hs: 1, as: 2, venue: "St. James' Park", att: 52473, goals: [ { p: "Erling Haaland", t: "MCI", min: "17" }, { p: "Jacob Murphy", t: "NEW", min: "41" }, { p: "Jérémy Doku", t: "MCI", min: "44" } ] },
   { gw: 17, kickoff: "2026-12-27T14:00:00Z", home: "COV", away: "CHE", hs: 1, as: 3, venue: "Coventry Building Society Arena", att: 31729, goals: [ { p: "João Pedro", t: "CHE", min: "7" }, { p: "João Pedro", t: "CHE", min: "56" }, { p: "João Pedro", t: "CHE", min: "62" }, { p: "Ephron Mason-Clark", t: "COV", min: "76" } ] },
   { gw: 17, kickoff: "2026-12-27T16:30:00Z", home: "MUN", away: "NFO", hs: 2, as: 0, venue: "Old Trafford", att: 74118, goals: [ { p: "Youri Tielemans", t: "MUN", min: "47" }, { p: "Marcus Rashford", t: "MUN", min: "51" } ] },
+  { gw: 17, kickoff: "2026-12-27T19:00:00Z", home: "CRY", away: "ARS", hs: 1, as: 1, venue: "Selhurst Park", att: 25173, goals: [ { p: "Kai Havertz", t: "ARS", min: "71" }, { p: "Axel Disasi", t: "CRY", min: "80" } ] },
 ];
 var FIXTURES = [
-  { gw: 17, kickoff: "2026-12-27T19:00:00Z", home: "CRY", away: "ARS", venue: "Selhurst Park", live: true, hs: 0, as: 0, clock: "36'00" },
   { gw: 18, kickoff: "2026-12-29T19:30:00Z", home: "HUL", away: "LEE", venue: "The MKM Stadium" },
   { gw: 18, kickoff: "2026-12-29T19:30:00Z", home: "TOT", away: "BHA", venue: "Tottenham Hotspur Stadium" },
   { gw: 18, kickoff: "2026-12-29T20:15:00Z", home: "EVE", away: "MCI", venue: "Hill Dickinson Stadium" },
@@ -385,8 +385,8 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
+  { id: "K_dmsnpyEmQ", title: "水晶宮 vs 阿仙奴-傑出阿仙奴Youtube Live-聲音直播球迷交流-28/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-27T21:34:07Z" },
   { id: "3S9tZatSGEw", title: "曼聯 vs 諾定咸森林-文傑講波經Youtube live-聲音直播球迷交流-28/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-27T18:33:25Z" },
-  { id: "K_dmsnpyEmQ", title: "水晶宮 vs 阿仙奴-傑出阿仙奴Youtube Live-聲音直播球迷交流-28/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-27T16:06:52Z" },
   { id: "klgMGrkSyic", title: "(測試版直播) 侯城 vs 利物浦-文傑講波經Youtube live-聲音直播球迷交流-27/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-26T19:42:08Z" },
   { id: "nmoBse_yY0A", title: "直播測試 2", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-25T20:27:54Z" },
   { id: "rH-O5OunuGs", title: "直播測試", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-25T19:34:34Z" },
