@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-30 00:29 (HKT) 產生。 */
-var LIVE = { updated: "2026-12-30 00:29", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-30 06:40 (HKT) 產生。 */
+var LIVE = { updated: "2026-12-30 06:40", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -171,11 +171,11 @@ var RESULTS = [
   { gw: 17, kickoff: "2026-12-27T14:00:00Z", home: "COV", away: "CHE", hs: 1, as: 3, venue: "Coventry Building Society Arena", att: 31729, goals: [ { p: "João Pedro", t: "CHE", min: "7" }, { p: "João Pedro", t: "CHE", min: "56" }, { p: "João Pedro", t: "CHE", min: "62" }, { p: "Ephron Mason-Clark", t: "COV", min: "76" } ] },
   { gw: 17, kickoff: "2026-12-27T16:30:00Z", home: "MUN", away: "NFO", hs: 2, as: 0, venue: "Old Trafford", att: 74118, goals: [ { p: "Youri Tielemans", t: "MUN", min: "47" }, { p: "Marcus Rashford", t: "MUN", min: "51" } ] },
   { gw: 17, kickoff: "2026-12-27T19:00:00Z", home: "CRY", away: "ARS", hs: 1, as: 1, venue: "Selhurst Park", att: 25173, goals: [ { p: "Kai Havertz", t: "ARS", min: "71" }, { p: "Axel Disasi", t: "CRY", min: "80" } ] },
+  { gw: 18, kickoff: "2026-12-29T19:30:00Z", home: "HUL", away: "LEE", hs: 0, as: 5, venue: "The MKM Stadium", att: 24468, goals: [ { p: "Dominic Calvert-Lewin", t: "LEE", min: "5", pen: true }, { p: "James Justin", t: "LEE", min: "37" }, { p: "Nico Elvedi", t: "LEE", min: "40" }, { p: "Anton Stach", t: "LEE", min: "80" }, { p: "Anton Stach", t: "LEE", min: "87" } ] },
+  { gw: 18, kickoff: "2026-12-29T19:30:00Z", home: "TOT", away: "BHA", hs: 1, as: 1, venue: "Tottenham Hotspur Stadium", att: 61489, goals: [ { p: "Omar Marmoush", t: "TOT", min: "4" }, { p: "Charalampos Kostoulas", t: "BHA", min: "33" } ] },
+  { gw: 18, kickoff: "2026-12-29T20:15:00Z", home: "EVE", away: "MCI", hs: 0, as: 0, venue: "Hill Dickinson Stadium", att: null, goals: [  ] },
 ];
 var FIXTURES = [
-  { gw: 18, kickoff: "2026-12-29T19:30:00Z", home: "HUL", away: "LEE", venue: "The MKM Stadium" },
-  { gw: 18, kickoff: "2026-12-29T19:30:00Z", home: "TOT", away: "BHA", venue: "Tottenham Hotspur Stadium" },
-  { gw: 18, kickoff: "2026-12-29T20:15:00Z", home: "EVE", away: "MCI", venue: "Hill Dickinson Stadium" },
   { gw: 18, kickoff: "2026-12-30T19:30:00Z", home: "COV", away: "BRE", venue: "Coventry Building Society Arena" },
   { gw: 18, kickoff: "2026-12-30T19:30:00Z", home: "CRY", away: "BOU", venue: "Selhurst Park" },
   { gw: 18, kickoff: "2026-12-30T19:30:00Z", home: "FUL", away: "ARS", venue: "Craven Cottage" },
@@ -407,6 +407,6 @@ var ASSISTS = [
   { n: "Bradley Barcola", t: "LIV", v: 5 },
   { n: "Bruno Fernandes", t: "MUN", v: 5 },
   { n: "Evanilson", t: "BOU", v: 5 },
+  { n: "Pascal Groß", t: "BHA", v: 5 },
   { n: "Pedro Neto", t: "CHE", v: 5 },
-  { n: "John McGinn", t: "AVL", v: 5 },
 ];
