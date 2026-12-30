@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-30 06:40 (HKT) 產生。 */
-var LIVE = { updated: "2026-12-30 06:40", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-31 07:35 (HKT) 產生。 */
+var LIVE = { updated: "2026-12-31 07:35", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -173,16 +173,16 @@ var RESULTS = [
   { gw: 17, kickoff: "2026-12-27T19:00:00Z", home: "CRY", away: "ARS", hs: 1, as: 1, venue: "Selhurst Park", att: 25173, goals: [ { p: "Kai Havertz", t: "ARS", min: "71" }, { p: "Axel Disasi", t: "CRY", min: "80" } ] },
   { gw: 18, kickoff: "2026-12-29T19:30:00Z", home: "HUL", away: "LEE", hs: 0, as: 5, venue: "The MKM Stadium", att: 24468, goals: [ { p: "Dominic Calvert-Lewin", t: "LEE", min: "5", pen: true }, { p: "James Justin", t: "LEE", min: "37" }, { p: "Nico Elvedi", t: "LEE", min: "40" }, { p: "Anton Stach", t: "LEE", min: "80" }, { p: "Anton Stach", t: "LEE", min: "87" } ] },
   { gw: 18, kickoff: "2026-12-29T19:30:00Z", home: "TOT", away: "BHA", hs: 1, as: 1, venue: "Tottenham Hotspur Stadium", att: 61489, goals: [ { p: "Omar Marmoush", t: "TOT", min: "4" }, { p: "Charalampos Kostoulas", t: "BHA", min: "33" } ] },
-  { gw: 18, kickoff: "2026-12-29T20:15:00Z", home: "EVE", away: "MCI", hs: 0, as: 0, venue: "Hill Dickinson Stadium", att: null, goals: [  ] },
+  { gw: 18, kickoff: "2026-12-29T20:15:00Z", home: "EVE", away: "MCI", hs: 0, as: 0, venue: "Hill Dickinson Stadium", att: 52420, goals: [  ] },
+  { gw: 18, kickoff: "2026-12-30T19:30:00Z", home: "COV", away: "BRE", hs: 1, as: 3, venue: "Coventry Building Society Arena", att: 31428, goals: [ { p: "Jaidon Anthony", t: "BRE", min: "5" }, { p: "Jack Rudoni", t: "COV", min: "27" }, { p: "Igor Thiago", t: "BRE", min: "45", pen: true }, { p: "Fábio Carvalho", t: "BRE", min: "87" } ] },
+  { gw: 18, kickoff: "2026-12-30T19:30:00Z", home: "CRY", away: "BOU", hs: 0, as: 2, venue: "Selhurst Park", att: null, goals: [ { p: "David Brooks", t: "BOU", min: "72" }, { p: "Justin Kluivert", t: "BOU", min: "90+2", pen: true } ] },
+  { gw: 18, kickoff: "2026-12-30T19:30:00Z", home: "FUL", away: "ARS", hs: 1, as: 2, venue: "Craven Cottage", att: 27568, goals: [ { p: "Calvin Bassey", t: "FUL", min: "12" }, { p: "Piero Hincapié", t: "ARS", min: "20" }, { p: "Christos Tzolis", t: "ARS", min: "41" } ] },
+  { gw: 18, kickoff: "2026-12-30T19:30:00Z", home: "MUN", away: "SUN", hs: 2, as: 0, venue: "Old Trafford", att: 74091, goals: [ { p: "Marcus Rashford", t: "MUN", min: "2" }, { p: "Bruno Fernandes", t: "MUN", min: "67" } ] },
+  { gw: 18, kickoff: "2026-12-30T19:30:00Z", home: "NEW", away: "NFO", hs: 2, as: 2, venue: "St. James' Park", att: 52616, goals: [ { p: "Harvey Barnes", t: "NEW", min: "10" }, { p: "Harvey Barnes", t: "NEW", min: "20" }, { p: "Liam Delap", t: "NFO", min: "49" }, { p: "Morgan Gibbs-White", t: "NFO", min: "62" } ] },
+  { gw: 18, kickoff: "2026-12-30T20:15:00Z", home: "AVL", away: "LIV", hs: 2, as: 5, venue: "Villa Park", att: 36888, goals: [ { p: "Pau Torres", t: "AVL", min: "21" }, { p: "John McGinn", t: "AVL", min: "26", pen: true }, { p: "Trey Nyoni", t: "LIV", min: "45+8" }, { p: "Alexis Mac Allister", t: "LIV", min: "62" }, { p: "Federico Chiesa", t: "LIV", min: "71" }, { p: "Lewis Koumas", t: "LIV", min: "87" }, { p: "Florian Wirtz", t: "LIV", min: "89" } ] },
+  { gw: 18, kickoff: "2026-12-30T20:15:00Z", home: "IPS", away: "CHE", hs: 0, as: 4, venue: "Portman Road", att: 29697, goals: [ { p: "Moisés Caicedo", t: "CHE", min: "37" }, { p: "Moisés Caicedo", t: "CHE", min: "50" }, { p: "Morgan Rogers", t: "CHE", min: "78" }, { p: "João Pedro", t: "CHE", min: "83" } ] },
 ];
 var FIXTURES = [
-  { gw: 18, kickoff: "2026-12-30T19:30:00Z", home: "COV", away: "BRE", venue: "Coventry Building Society Arena" },
-  { gw: 18, kickoff: "2026-12-30T19:30:00Z", home: "CRY", away: "BOU", venue: "Selhurst Park" },
-  { gw: 18, kickoff: "2026-12-30T19:30:00Z", home: "FUL", away: "ARS", venue: "Craven Cottage" },
-  { gw: 18, kickoff: "2026-12-30T19:30:00Z", home: "MUN", away: "SUN", venue: "Old Trafford" },
-  { gw: 18, kickoff: "2026-12-30T19:30:00Z", home: "NEW", away: "NFO", venue: "St. James' Park" },
-  { gw: 18, kickoff: "2026-12-30T20:15:00Z", home: "AVL", away: "LIV", venue: "Villa Park" },
-  { gw: 18, kickoff: "2026-12-30T20:15:00Z", home: "IPS", away: "CHE", venue: "Portman Road" },
   { gw: 19, kickoff: "2027-01-01T20:00:00Z", home: "LEE", away: "EVE", venue: "Elland Road" },
   { gw: 19, kickoff: "2027-01-02T12:30:00Z", home: "BHA", away: "MUN", venue: "American Express Stadium" },
   { gw: 19, kickoff: "2027-01-02T15:00:00Z", home: "ARS", away: "IPS", venue: "Emirates Stadium" },
@@ -385,6 +385,7 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
+  { id: "Xr8aa5-rSt0", title: "阿仙奴表現退步，因為英超已冇對手？-傑出阿仙奴30/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-30T17:27:41Z" },
   { id: "x-zDYyiQ96E", title: "數據**篤爆** 阿仙奴虛弱攻擊力大現形--傑出阿仙奴Youtube Live-聲音直播球迷交流-29/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-29T16:14:43Z" },
   { id: "Gt8-6Jnu_iw", title: "轉會大神EP136 -追紐沙風險太大/不追紐沙風險更大/拉舒福特搶手？-文傑講波經29/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-29T13:43:47Z" },
   { id: "K_dmsnpyEmQ", title: "水晶宮 vs 阿仙奴-傑出阿仙奴Youtube Live-聲音直播球迷交流-28/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-27T21:34:07Z" },
@@ -396,14 +397,13 @@ var VIDEOS = [
   { id: "btzwyapQ-so", title: "阿仙奴 vs 曼聯 live", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-20T19:17:13Z" },
   { id: "w4T7-ZMlXcw", title: "夏域斯賣唔賣？/ Nusa買唔買？-傑出阿仙奴19/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-18T21:43:23Z" },
   { id: "ZvhSdCdyXR0", title: "《沉降兄弟》EP01-曼聯將會損失幾多？曼城日子又仲有幾多？文傑講波經18/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-18T20:16:50Z" },
-  { id: "wnL7sAa4YMg", title: "冇人肯加盟曼聯？點樣增強實力？點樣護級？-文傑講波經16/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-15T19:50:36Z" },
 ];
 var ASSISTS = [
   { n: "Johan Manzambi", t: "AVL", v: 8 },
+  { n: "Florian Wirtz", t: "LIV", v: 8 },
   { n: "Maxim De Cuyper", t: "BHA", v: 6 },
   { n: "Josko Gvardiol", t: "MCI", v: 6 },
   { n: "Declan Rice", t: "ARS", v: 6 },
-  { n: "Florian Wirtz", t: "LIV", v: 6 },
   { n: "Bradley Barcola", t: "LIV", v: 5 },
   { n: "Bruno Fernandes", t: "MUN", v: 5 },
   { n: "Evanilson", t: "BOU", v: 5 },
