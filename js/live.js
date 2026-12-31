@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2026-12-31 07:35 (HKT) 產生。 */
-var LIVE = { updated: "2026-12-31 07:35", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2027-01-01 00:16 (HKT) 產生。 */
+var LIVE = { updated: "2027-01-01 00:16", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -175,7 +175,7 @@ var RESULTS = [
   { gw: 18, kickoff: "2026-12-29T19:30:00Z", home: "TOT", away: "BHA", hs: 1, as: 1, venue: "Tottenham Hotspur Stadium", att: 61489, goals: [ { p: "Omar Marmoush", t: "TOT", min: "4" }, { p: "Charalampos Kostoulas", t: "BHA", min: "33" } ] },
   { gw: 18, kickoff: "2026-12-29T20:15:00Z", home: "EVE", away: "MCI", hs: 0, as: 0, venue: "Hill Dickinson Stadium", att: 52420, goals: [  ] },
   { gw: 18, kickoff: "2026-12-30T19:30:00Z", home: "COV", away: "BRE", hs: 1, as: 3, venue: "Coventry Building Society Arena", att: 31428, goals: [ { p: "Jaidon Anthony", t: "BRE", min: "5" }, { p: "Jack Rudoni", t: "COV", min: "27" }, { p: "Igor Thiago", t: "BRE", min: "45", pen: true }, { p: "Fábio Carvalho", t: "BRE", min: "87" } ] },
-  { gw: 18, kickoff: "2026-12-30T19:30:00Z", home: "CRY", away: "BOU", hs: 0, as: 2, venue: "Selhurst Park", att: null, goals: [ { p: "David Brooks", t: "BOU", min: "72" }, { p: "Justin Kluivert", t: "BOU", min: "90+2", pen: true } ] },
+  { gw: 18, kickoff: "2026-12-30T19:30:00Z", home: "CRY", away: "BOU", hs: 0, as: 2, venue: "Selhurst Park", att: 25083, goals: [ { p: "David Brooks", t: "BOU", min: "72" }, { p: "Justin Kluivert", t: "BOU", min: "90+2", pen: true } ] },
   { gw: 18, kickoff: "2026-12-30T19:30:00Z", home: "FUL", away: "ARS", hs: 1, as: 2, venue: "Craven Cottage", att: 27568, goals: [ { p: "Calvin Bassey", t: "FUL", min: "12" }, { p: "Piero Hincapié", t: "ARS", min: "20" }, { p: "Christos Tzolis", t: "ARS", min: "41" } ] },
   { gw: 18, kickoff: "2026-12-30T19:30:00Z", home: "MUN", away: "SUN", hs: 2, as: 0, venue: "Old Trafford", att: 74091, goals: [ { p: "Marcus Rashford", t: "MUN", min: "2" }, { p: "Bruno Fernandes", t: "MUN", min: "67" } ] },
   { gw: 18, kickoff: "2026-12-30T19:30:00Z", home: "NEW", away: "NFO", hs: 2, as: 2, venue: "St. James' Park", att: 52616, goals: [ { p: "Harvey Barnes", t: "NEW", min: "10" }, { p: "Harvey Barnes", t: "NEW", min: "20" }, { p: "Liam Delap", t: "NFO", min: "49" }, { p: "Morgan Gibbs-White", t: "NFO", min: "62" } ] },
