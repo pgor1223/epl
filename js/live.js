@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2027-01-01 06:36 (HKT) 產生。 */
-var LIVE = { updated: "2027-01-01 06:36", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2027-01-02 04:47 (HKT) 產生。 */
+var LIVE = { updated: "2027-01-02 04:47", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -183,7 +183,7 @@ var RESULTS = [
   { gw: 18, kickoff: "2026-12-30T20:15:00Z", home: "IPS", away: "CHE", hs: 0, as: 4, venue: "Portman Road", att: 29697, goals: [ { p: "Moisés Caicedo", t: "CHE", min: "37" }, { p: "Moisés Caicedo", t: "CHE", min: "50" }, { p: "Morgan Rogers", t: "CHE", min: "78" }, { p: "João Pedro", t: "CHE", min: "83" } ] },
 ];
 var FIXTURES = [
-  { gw: 19, kickoff: "2027-01-01T20:00:00Z", home: "LEE", away: "EVE", venue: "Elland Road" },
+  { gw: 19, kickoff: "2027-01-01T20:00:00Z", home: "LEE", away: "EVE", venue: "Elland Road", live: true, hs: 2, as: 0, clock: "40'00" },
   { gw: 19, kickoff: "2027-01-02T12:30:00Z", home: "BHA", away: "MUN", venue: "American Express Stadium" },
   { gw: 19, kickoff: "2027-01-02T15:00:00Z", home: "ARS", away: "IPS", venue: "Emirates Stadium" },
   { gw: 19, kickoff: "2027-01-02T15:00:00Z", home: "BRE", away: "CRY", venue: "Gtech Community Stadium" },
@@ -385,6 +385,8 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
+  { id: "P9q_9qwSmu8", title: "轉會大神EP137-大巴黎要搶走耶迪斯/ 屈堅斯6千萬可回流/ 盧卡古又決裂-文傑講波經01/01/27", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2027-01-01T19:45:07Z" },
+  { id: "rV_n2t0GZ0o", title: "兵工廠持續虧損！/ 是角球無靈還是腳頭無靈？-傑出阿仙奴01/01/27", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2027-01-01T17:20:20Z" },
   { id: "9uXRFJaQ5hM", title: "（賽後評）富咸1:2阿仙奴 / 阿迪達限制球員想像空間？/ Saka是下半季的寄望-傑出阿仙奴31/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-31T20:32:16Z" },
   { id: "Xr8aa5-rSt0", title: "阿仙奴表現退步，因為英超已冇對手？-傑出阿仙奴30/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-30T17:27:41Z" },
   { id: "x-zDYyiQ96E", title: "數據**篤爆** 阿仙奴虛弱攻擊力大現形--傑出阿仙奴Youtube Live-聲音直播球迷交流-29/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-29T16:14:43Z" },
@@ -395,8 +397,6 @@ var VIDEOS = [
   { id: "nmoBse_yY0A", title: "直播測試 2", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-25T20:27:54Z" },
   { id: "rH-O5OunuGs", title: "直播測試", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-25T19:34:34Z" },
   { id: "W6fz_0kTh98", title: "再度維尼素斯 / 阿歷斯. 史葛加盟肯定要取替其中一人-傑出阿仙奴-25/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-24T21:20:05Z" },
-  { id: "btzwyapQ-so", title: "阿仙奴 vs 曼聯 live", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-20T19:17:13Z" },
-  { id: "w4T7-ZMlXcw", title: "夏域斯賣唔賣？/ Nusa買唔買？-傑出阿仙奴19/12/26", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2026-12-18T21:43:23Z" },
 ];
 var ASSISTS = [
   { n: "Johan Manzambi", t: "AVL", v: 8 },
