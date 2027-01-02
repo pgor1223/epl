@@ -1,5 +1,5 @@
-/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2027-01-02 16:59 (HKT) 產生。 */
-var LIVE = { updated: "2027-01-02 16:59", season: 841 };
+/* 自動產生檔案，請勿手動編輯。由 tools/update-epl.ps1 於 2027-01-03 00:08 (HKT) 產生。 */
+var LIVE = { updated: "2027-01-03 00:08", season: 841 };
 var RESULTS = [
   { gw: 1, kickoff: "2026-08-21T19:00:00Z", home: "ARS", away: "COV", hs: 3, as: 0, venue: "Emirates Stadium", att: 60098, goals: [ { p: "Kai Havertz", t: "ARS", min: "15" }, { p: "Bukayo Saka", t: "ARS", min: "23" }, { p: "Martin Ødegaard", t: "ARS", min: "49" } ] },
   { gw: 1, kickoff: "2026-08-22T11:30:00Z", home: "HUL", away: "MUN", hs: 2, as: 0, venue: "The MKM Stadium", att: 24470, goals: [ { p: "Semi Ajayi", t: "HUL", min: "17" }, { p: "Nobel Mendy", t: "HUL", min: "38" } ] },
@@ -182,14 +182,14 @@ var RESULTS = [
   { gw: 18, kickoff: "2026-12-30T20:15:00Z", home: "AVL", away: "LIV", hs: 2, as: 5, venue: "Villa Park", att: 36888, goals: [ { p: "Pau Torres", t: "AVL", min: "21" }, { p: "John McGinn", t: "AVL", min: "26", pen: true }, { p: "Trey Nyoni", t: "LIV", min: "45+8" }, { p: "Alexis Mac Allister", t: "LIV", min: "62" }, { p: "Federico Chiesa", t: "LIV", min: "71" }, { p: "Lewis Koumas", t: "LIV", min: "87" }, { p: "Florian Wirtz", t: "LIV", min: "89" } ] },
   { gw: 18, kickoff: "2026-12-30T20:15:00Z", home: "IPS", away: "CHE", hs: 0, as: 4, venue: "Portman Road", att: 29697, goals: [ { p: "Moisés Caicedo", t: "CHE", min: "37" }, { p: "Moisés Caicedo", t: "CHE", min: "50" }, { p: "Morgan Rogers", t: "CHE", min: "78" }, { p: "João Pedro", t: "CHE", min: "83" } ] },
   { gw: 19, kickoff: "2027-01-01T20:00:00Z", home: "LEE", away: "EVE", hs: 3, as: 1, venue: "Elland Road", att: 37060, goals: [ { p: "Noah Okafor", t: "LEE", min: "9" }, { p: "Sean Longstaff", t: "LEE", min: "24" }, { p: "Dominic Calvert-Lewin", t: "LEE", min: "45" }, { p: "Charly Alcaraz", t: "EVE", min: "80" } ] },
+  { gw: 19, kickoff: "2027-01-02T12:30:00Z", home: "BHA", away: "MUN", hs: 4, as: 2, venue: "American Express Stadium", att: 32019, goals: [ { p: "Maxim De Cuyper", t: "BHA", min: "9" }, { p: "Pascal Struijk", t: "BHA", min: "47", og: true }, { p: "Jack Hinshelwood", t: "BHA", min: "49" }, { p: "Bryan Mbeumo", t: "MUN", min: "51" }, { p: "Diego Gómez", t: "BHA", min: "69" }, { p: "Pascal Groß", t: "BHA", min: "82" } ] },
 ];
 var FIXTURES = [
-  { gw: 19, kickoff: "2027-01-02T12:30:00Z", home: "BHA", away: "MUN", venue: "American Express Stadium" },
-  { gw: 19, kickoff: "2027-01-02T15:00:00Z", home: "ARS", away: "IPS", venue: "Emirates Stadium" },
-  { gw: 19, kickoff: "2027-01-02T15:00:00Z", home: "BRE", away: "CRY", venue: "Gtech Community Stadium" },
-  { gw: 19, kickoff: "2027-01-02T15:00:00Z", home: "LIV", away: "COV", venue: "Anfield" },
-  { gw: 19, kickoff: "2027-01-02T15:00:00Z", home: "NFO", away: "FUL", venue: "The City Ground" },
-  { gw: 19, kickoff: "2027-01-02T15:00:00Z", home: "SUN", away: "HUL", venue: "Stadium of Light" },
+  { gw: 19, kickoff: "2027-01-02T15:00:00Z", home: "ARS", away: "IPS", venue: "Emirates Stadium", live: true, hs: 0, as: 0, clock: "45+2'00" },
+  { gw: 19, kickoff: "2027-01-02T15:00:00Z", home: "BRE", away: "CRY", venue: "Gtech Community Stadium", live: true, hs: 1, as: 2, clock: "45+3'00" },
+  { gw: 19, kickoff: "2027-01-02T15:00:00Z", home: "LIV", away: "COV", venue: "Anfield", live: true, hs: 0, as: 1, clock: "45+2'00" },
+  { gw: 19, kickoff: "2027-01-02T15:00:00Z", home: "NFO", away: "FUL", venue: "The City Ground", live: true, hs: 0, as: 0, clock: "45+2'00" },
+  { gw: 19, kickoff: "2027-01-02T15:00:00Z", home: "SUN", away: "HUL", venue: "Stadium of Light", live: true, hs: 0, as: 0, clock: "45+2'00" },
   { gw: 19, kickoff: "2027-01-02T17:30:00Z", home: "BOU", away: "AVL", venue: "Vitality Stadium" },
   { gw: 19, kickoff: "2027-01-03T14:00:00Z", home: "CHE", away: "NEW", venue: "Stamford Bridge" },
   { gw: 19, kickoff: "2027-01-03T16:30:00Z", home: "MCI", away: "TOT", venue: "Etihad Stadium", featured: true },
@@ -385,7 +385,7 @@ var FIXTURES = [
   { gw: 38, kickoff: "2027-05-30T15:00:00Z", home: "SUN", away: "MCI", venue: "Stadium of Light" },
 ];
 var VIDEOS = [
-  { id: "Zoef82RFDyI", title: "白禮頓 vs 曼聯-文傑講波經Youtube Live-聲音直播球迷交流-02/01/27", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2027-01-02T07:12:55Z" },
+  { id: "Zoef82RFDyI", title: "白禮頓 vs 曼聯-文傑講波經Youtube Live-聲音直播球迷交流-02/01/27", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2027-01-02T14:34:32Z" },
   { id: "HMoWUgWa7fI", title: "阿仙奴 vs 葉士域治--傑出阿仙奴Youtube Live-聲音直播球迷交流-02/01/27", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2027-01-02T07:07:54Z" },
   { id: "P9q_9qwSmu8", title: "轉會大神EP137-大巴黎要搶走耶迪斯/ 屈堅斯6千萬可回流/ 盧卡古又決裂-文傑講波經01/01/27", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2027-01-01T19:45:07Z" },
   { id: "rV_n2t0GZ0o", title: "兵工廠持續虧損！/ 是角球無靈還是腳頭無靈？-傑出阿仙奴01/01/27", channel: "袁文傑Andrew Yuen", label: "廣東話", published: "2027-01-01T17:20:20Z" },
@@ -401,7 +401,7 @@ var VIDEOS = [
 var ASSISTS = [
   { n: "Johan Manzambi", t: "AVL", v: 8 },
   { n: "Florian Wirtz", t: "LIV", v: 8 },
-  { n: "Maxim De Cuyper", t: "BHA", v: 6 },
+  { n: "Maxim De Cuyper", t: "BHA", v: 7 },
   { n: "Josko Gvardiol", t: "MCI", v: 6 },
   { n: "Declan Rice", t: "ARS", v: 6 },
   { n: "Bradley Barcola", t: "LIV", v: 5 },
